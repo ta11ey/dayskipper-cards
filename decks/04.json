@@ -1,0 +1,181 @@
+{
+  "nn": "04",
+  "title": "Secondary Ports",
+  "cards": [
+    {
+      "id": "04-001",
+      "q": "What is a standard port?",
+      "a": "A selected harbour for which the almanac gives full daily tide tables (times and heights of HW and LW) and a tidal curve."
+    },
+    {
+      "id": "04-002",
+      "q": "What is a secondary port?",
+      "a": "A smaller port with no tide table or tidal curve in the almanac; its tides are found by applying published differences to an associated standard port."
+    },
+    {
+      "id": "04-003",
+      "q": "Why do almanacs not print full tide tables for every port?",
+      "a": "There is not enough space for the hundreds of small secondary ports, so difference tables are published instead."
+    },
+    {
+      "id": "04-004",
+      "q": "How do you obtain tide times and heights for a secondary port using only an almanac?",
+      "a": "Apply the corrections from the secondary port's difference table to the times and heights of the associated standard port."
+    },
+    {
+      "id": "04-005",
+      "q": "Can tidal differences between nearby ports be significant?",
+      "a": "Yes, they can be quite large even over a small distance, so always allow for them."
+    },
+    {
+      "id": "04-006",
+      "q": "In the Solent, how does the spring range at Portsmouth compare with the west end of the Solent?",
+      "a": "About 3.9 m at Portsmouth but only about 2 m at the west end."
+    },
+    {
+      "id": "04-007",
+      "q": "Why does high water occur at different times at ports along a coastline?",
+      "a": "The flood tide moves like a wave along the coast, so HW arrives earlier at ports it reaches first and later at ports beyond the standard port."
+    },
+    {
+      "id": "04-008",
+      "q": "What physical features have a large effect on the times and heights of tides?",
+      "a": "The shape of the seabed and the land."
+    },
+    {
+      "id": "04-009",
+      "q": "Which standard port is a secondary port's tidal data linked to?",
+      "a": "A designated standard port in close proximity to the secondary port."
+    },
+    {
+      "id": "04-010",
+      "q": "How does an almanac show which standard port a secondary port is based on?",
+      "a": "A table at the top of the secondary port's page names the standard port, with an arrow showing which direction to look for its tide tables."
+    },
+    {
+      "id": "04-011",
+      "q": "How many columns does a secondary port difference table have?",
+      "a": "Eight."
+    },
+    {
+      "id": "04-012",
+      "q": "In a difference table, what do the reference times at the head of each time column mean?",
+      "a": "If HW (or LW) at the standard port occurs exactly at one of those times, apply the difference shown in that column."
+    },
+    {
+      "id": "04-013",
+      "q": "If HW at the standard port is 1200 UT and the secondary port HW difference at 1200 is -0038, when is HW at the secondary port?",
+      "a": "1122 UT, 38 minutes earlier."
+    },
+    {
+      "id": "04-014",
+      "q": "What do you do when the standard port HW time falls between the reference times in the difference table?",
+      "a": "Interpolate between the two differences in proportion to the time."
+    },
+    {
+      "id": "04-015",
+      "q": "HW at the standard port is 0900, halfway between reference times 0600 (difference -0018) and 1200 (difference -0038). What difference do you apply?",
+      "a": "-0028, halfway between the two, giving HW at the secondary port at 0832."
+    },
+    {
+      "id": "04-016",
+      "q": "Is the interval between reference times in a difference table always 6 hours?",
+      "a": "No. It is normally 6 hours but not always."
+    },
+    {
+      "id": "04-017",
+      "q": "Can a secondary port's time differences be positive as well as negative?",
+      "a": "Yes. Differences may range from later to earlier or vice versa, depending on where the secondary port lies relative to the standard port."
+    },
+    {
+      "id": "04-018",
+      "q": "What does a time difference of -0110 in a difference table mean?",
+      "a": "1 hour and 10 minutes earlier, not 110 minutes."
+    },
+    {
+      "id": "04-019",
+      "q": "In what time zone are the times in a difference table based, and what must you do during daylight saving time?",
+      "a": "The standard time zone for the port (UT in the British Isles); calculate the secondary port times in standard time first, then convert to DST."
+    },
+    {
+      "id": "04-020",
+      "q": "Why is the exact time of low water at a secondary port usually less important than high water?",
+      "a": "Because tidal curves are centred on high water."
+    },
+    {
+      "id": "04-021",
+      "q": "How do you find the time of low water at a secondary port?",
+      "a": "Exactly the same process as for high water: apply the LW time difference to the standard port LW time, interpolating if necessary."
+    },
+    {
+      "id": "04-022",
+      "q": "How do you find the heights of HW and LW at a secondary port?",
+      "a": "Apply the height differences from the table to the standard port heights, interpolating between the tabulated values if necessary."
+    },
+    {
+      "id": "04-023",
+      "q": "If HW height at the standard port is 4.2 m and the secondary port height difference is +0.2 m, what is HW height at the secondary port?",
+      "a": "4.4 m."
+    },
+    {
+      "id": "04-024",
+      "q": "Once you have the secondary port's times and heights of HW and LW, which tidal curve do you use to find intermediate heights?",
+      "a": "The tidal curve of the associated standard port."
+    },
+    {
+      "id": "04-025",
+      "q": "On a tidal curve diagram, what is 'today's curve'?",
+      "a": "The straight line drawn on the height scale joining the marked HW and LW heights for the day."
+    },
+    {
+      "id": "04-026",
+      "q": "When a tidal curve shows separate spring and neap curves, how do you decide which to use?",
+      "a": "Compare the day's range at the standard port with the spring and neap ranges and interpolate between the two curves as needed."
+    },
+    {
+      "id": "04-027",
+      "q": "How do you calculate the fall of tide between now and the next low water?",
+      "a": "Height of tide now minus height of tide at the next low water."
+    },
+    {
+      "id": "04-028",
+      "q": "What is the formula for the minimum depth to anchor in to avoid grounding at the next low water?",
+      "a": "Fall of tide plus draught plus safety margin."
+    },
+    {
+      "id": "04-029",
+      "q": "You anchor with height of tide 2.4 m, next LW height 0.9 m, draught 2.0 m and a 0.5 m safety margin. What minimum depth must you anchor in?",
+      "a": "4.0 m (fall of 1.5 m plus 2.0 m draught plus 0.5 m margin)."
+    },
+    {
+      "id": "04-030",
+      "q": "If you anchor in exactly the minimum calculated depth, what depth remains under you at the next low water?",
+      "a": "Your draught plus the safety margin (for example 2.0 m plus 0.5 m equals 2.5 m)."
+    },
+    {
+      "id": "04-031",
+      "q": "How can you find secondary port tide times and heights without doing difference calculations?",
+      "a": "Use a local tide table for the secondary port, or Admiralty tide tables, a chartplotter, or a smartphone tidal prediction app."
+    },
+    {
+      "id": "04-032",
+      "q": "What is the simple method for finding intermediate tide heights at a secondary port if you have its local tide table?",
+      "a": "Look up the HW time and the HW and LW heights in the local table and plot them on the standard port's tidal curve, just like a standard port calculation."
+    },
+    {
+      "id": "04-033",
+      "q": "Who publishes tide tables for secondary ports and where can you get them?",
+      "a": "National authorities such as the UK Hydrographic Office and independent publishers; buy them from a yacht chandlery, or marinas often give berth holders a copy."
+    },
+    {
+      "id": "04-034",
+      "q": "How often must you replace tide tables?",
+      "a": "Every year; tables are only valid for the year of publication."
+    },
+    {
+      "id": "04-035",
+      "q": "What is meant by a 'tidal' port?",
+      "a": "One that is not accessible at all states of the tide."
+    }
+  ]
+}

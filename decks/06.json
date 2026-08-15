@@ -1,0 +1,231 @@
+{
+  "nn": "06",
+  "title": "The Compass & Position Fixing",
+  "cards": [
+    {
+      "id": "06-001",
+      "q": "What are the two significant errors that affect a boat's magnetic compass?",
+      "a": "Magnetic variation and compass deviation."
+    },
+    {
+      "id": "06-002",
+      "q": "What is the total difference between a compass bearing and a true bearing?",
+      "a": "The sum of variation and deviation."
+    },
+    {
+      "id": "06-003",
+      "q": "What is magnetic variation?",
+      "a": "The angular difference between true north and magnetic north; it can be east or west of true north depending on your position."
+    },
+    {
+      "id": "06-004",
+      "q": "What causes magnetic variation?",
+      "a": "The Earth's magnetic field is not precisely aligned with its geographic axis; the field is produced in the outer liquid part of the Earth's core and varies with location and time."
+    },
+    {
+      "id": "06-005",
+      "q": "To which north are nautical charts oriented, and to which north does a magnetic compass point?",
+      "a": "Charts are oriented to true north; a magnetic compass points to magnetic north."
+    },
+    {
+      "id": "06-006",
+      "q": "Where was the Earth's magnetic north pole as of 2020, and in which direction is it moving?",
+      "a": "In the Arctic Ocean near the International Date Line, a few hundred miles from the true North Pole, moving away from Canada towards Siberia."
+    },
+    {
+      "id": "06-007",
+      "q": "What is the approximate range of magnetic variation across the British Isles?",
+      "a": "From about 0.5 degrees east at Lowestoft to 4 degrees west in parts of Northern Ireland, the Outer Hebrides and the west coast of Scotland."
+    },
+    {
+      "id": "06-008",
+      "q": "Where on a chart do you find the local magnetic variation?",
+      "a": "On the compass rose, which states the variation for that area, the year it was correct, and the annual change in brackets."
+    },
+    {
+      "id": "06-009",
+      "q": "Why does magnetic variation change over time?",
+      "a": "The magnetic north pole moves in a small circle around the true north pole over hundreds of years."
+    },
+    {
+      "id": "06-010",
+      "q": "How do you calculate the current variation from a compass rose?",
+      "a": "Take the variation and year given on the rose, multiply the annual change by the number of years since, then apply it: subtract an easterly annual change from westerly variation (and vice versa)."
+    },
+    {
+      "id": "06-011",
+      "q": "Variation on a compass rose is 7 degrees 25 minutes west in 2005, with annual change 8 minutes east. What is the variation in 2007?",
+      "a": "7 degrees 09 minutes west (2 years x 8 minutes = 16 minutes east, subtracted), rounded to 7 degrees west for practical use."
+    },
+    {
+      "id": "06-012",
+      "q": "Variation is 7 degrees 25 minutes west in 2005, changing 8 minutes east per year. What is the variation in 2018?",
+      "a": "13 years x 8 minutes = 104 minutes = 1 degree 44 minutes; 7 degrees 25 minutes west minus 1 degree 44 minutes = 5 degrees 41 minutes west, rounded to 6 degrees west."
+    },
+    {
+      "id": "06-013",
+      "q": "Why is calculated variation rounded to the nearest whole degree?",
+      "a": "In practice you cannot measure a bearing or steer a course to within a fraction of a degree."
+    },
+    {
+      "id": "06-014",
+      "q": "What is a local magnetic anomaly and how is it shown on a chart?",
+      "a": "An area where the compass may suffer a large random error (e.g. plus or minus 15 degrees), usually caused by iron ore deposits in the Earth's crust; shown enclosed by a squiggly line with the error value inside."
+    },
+    {
+      "id": "06-015",
+      "q": "What is compass deviation?",
+      "a": "A compass error specific to the boat and its heading, caused by electromagnetic fields from electrical equipment or ferrous metals near the compass."
+    },
+    {
+      "id": "06-016",
+      "q": "Why does deviation change as the boat changes course?",
+      "a": "The relative positions of the onboard magnetic influence (e.g. the engine) and the compass change with heading, so the deviation value differs on each heading."
+    },
+    {
+      "id": "06-017",
+      "q": "How does deviation differ from variation?",
+      "a": "Variation affects all boats equally in the same area at the same time; deviation is unique to each boat and varies with the boat's heading."
+    },
+    {
+      "id": "06-018",
+      "q": "How is a vessel's deviation recorded?",
+      "a": "On a deviation card, normally plotted as a graph (deviation curve) of deviation against heading; each vessel has its own unique curve."
+    },
+    {
+      "id": "06-019",
+      "q": "Who can check and correct a boat's steering compass, and how are errors reduced?",
+      "a": "A compass adjuster measures the deviation and alters the positions of magnets built into the compass to reduce errors to manageable figures."
+    },
+    {
+      "id": "06-020",
+      "q": "How can you check your steering compass for deviation using a transit?",
+      "a": "Head down a fixed transit of two charted objects in line; take the true bearing from the chart, apply variation to get the magnetic bearing, and compare with the compass reading. Any difference is deviation."
+    },
+    {
+      "id": "06-021",
+      "q": "Name some causes of compass deviation on board.",
+      "a": "Electrical circuits, radios, instruments and chart plotters, plus items brought near the compass such as tools, knives and anything containing magnets."
+    },
+    {
+      "id": "06-022",
+      "q": "Why can a deviation card not be made for a hand-bearing compass?",
+      "a": "It can be used anywhere on deck, and the deviation differs at each position."
+    },
+    {
+      "id": "06-023",
+      "q": "What precautions should you take when using a hand-bearing compass?",
+      "a": "Stand well away from ferrous metal objects such as radios and loudspeakers, keep mobile phones out of your pockets, and at night do not hold a head torch close to the compass as its batteries affect it."
+    },
+    {
+      "id": "06-024",
+      "q": "At Day Skipper level, must you allow for deviation and variation in chartwork?",
+      "a": "You must allow for variation; you need only be aware of deviation and are not expected to allow for it in chartwork."
+    },
+    {
+      "id": "06-025",
+      "q": "A hand-bearing compass reads 237 degrees M and variation is 6 degrees west. What true bearing do you plot?",
+      "a": "231 degrees T (237 minus 6)."
+    },
+    {
+      "id": "06-026",
+      "q": "What is the rule for converting compass to true with westerly variation?",
+      "a": "Subtract the variation. E.g. 135 M minus 6 W = 129 T."
+    },
+    {
+      "id": "06-027",
+      "q": "What is the rule for converting compass to true with easterly variation?",
+      "a": "Add the variation. E.g. 135 M plus 12 E = 147 T."
+    },
+    {
+      "id": "06-028",
+      "q": "What is the rule for converting true to compass with westerly variation?",
+      "a": "Add the variation. E.g. 045 T plus 7 W = 052 M."
+    },
+    {
+      "id": "06-029",
+      "q": "What is the rule for converting true to compass with easterly variation?",
+      "a": "Subtract the variation. E.g. 260 T minus 12 E = 248 M."
+    },
+    {
+      "id": "06-030",
+      "q": "What does the mnemonic CADET stand for and what does it tell you?",
+      "a": "Compass ADd East (to) True: going from compass to true, add easterly errors and subtract westerly errors; going from true to compass, do the reverse."
+    },
+    {
+      "id": "06-031",
+      "q": "What does 'Error West Compass Best, Error East Compass Least' mean?",
+      "a": "With westerly variation the compass reading is the higher number (subtract to get true); with easterly variation the compass reading is the lower number (add to get true)."
+    },
+    {
+      "id": "06-032",
+      "q": "What order of working does the mnemonic CDMVT give?",
+      "a": "Compass, Deviation, Magnetic, Variation, True: apply deviation to the compass bearing to get magnetic, then apply variation to get true."
+    },
+    {
+      "id": "06-033",
+      "q": "What suffixes should you write after bearings and courses, and what do they mean?",
+      "a": "M for magnetic, T for true (and C for compass)."
+    },
+    {
+      "id": "06-034",
+      "q": "What is the quickest and easiest way to fix your position?",
+      "a": "Note the time and log reading as you pass close to a charted object, and mark the position on the chart."
+    },
+    {
+      "id": "06-035",
+      "q": "Why should you be cautious using buoys to fix your position?",
+      "a": "Buoys can be relocated or move on the tide, especially in areas of shifting sand or mud banks; prefer objects firmly fixed to the seabed and keep charts up to date."
+    },
+    {
+      "id": "06-036",
+      "q": "What is a position line?",
+      "a": "A bearing of a known charted object plotted on the chart; the boat must lie somewhere along that line, though not at a known point on it."
+    },
+    {
+      "id": "06-037",
+      "q": "How does a visual fix work with two position lines?",
+      "a": "The boat must be on both lines at once, so the position is where the two position lines intersect."
+    },
+    {
+      "id": "06-038",
+      "q": "What is a three-point fix and why take a third bearing?",
+      "a": "A fix using bearings on three charted objects; the third line does not increase accuracy but guards against a bearing being wrongly read or plotted."
+    },
+    {
+      "id": "06-039",
+      "q": "What is a cocked hat, and where should the wary navigator assume the boat is?",
+      "a": "The triangle formed where three position lines fail to intersect perfectly; the smaller it is the better the fix, and you should assume your position is at the point closest to the nearest hazard."
+    },
+    {
+      "id": "06-040",
+      "q": "What is the perfect spread of bearings for a three-point fix?",
+      "a": "Three objects 120 degrees apart, splitting the circle equally, though this is rare in practice."
+    },
+    {
+      "id": "06-041",
+      "q": "What charted features make the best objects for visual bearings?",
+      "a": "Lighthouses, radio masts and buildings, as they do not move and are easy to sight; steep cliffs are better than shallow promontories."
+    },
+    {
+      "id": "06-042",
+      "q": "Why should you avoid taking bearings on objects that are too close together?",
+      "a": "The shallow angle of intersection creates a large area of uncertainty in the fix."
+    },
+    {
+      "id": "06-043",
+      "q": "In what order should you take the bearings for a three-point fix, and what do you do after?",
+      "a": "Take them quickly but carefully, leaving the object most abeam until last as that bearing changes fastest; then convert from magnetic to true and plot on the chart, marking the fix symbol with time and log reading."
+    },
+    {
+      "id": "06-044",
+      "q": "How do you fix your position using a single bearing and a depth reading?",
+      "a": "Plot the position line, then reduce the echo sounder depth by the height of tide to find when you cross a charted depth contour; your position is where the position line crosses the contour. E.g. with 2.2 m height of tide, a sounding of 22.2 m puts you on the 20 m contour."
+    },
+    {
+      "id": "06-045",
+      "q": "What is a transit and why is it such a good position line?",
+      "a": "Two charted objects seen in line with each other; it gives a quick, accurate position line with no variation to apply and no bearing-reading error, though you should still check the bearing in case you have identified the wrong object."
+    }
+  ]
+}

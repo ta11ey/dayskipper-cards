@@ -1,0 +1,281 @@
+{
+  "nn": "02",
+  "title": "Chart Familiarisation",
+  "cards": [
+    {
+      "id": "02-001",
+      "q": "Under SOLAS Chapter V Regulation 34, what must the master do before proceeding to sea?",
+      "a": "Ensure the intended voyage has been planned using the appropriate nautical charts and nautical publications for the area concerned."
+    },
+    {
+      "id": "02-002",
+      "q": "Which organisation produces official UK charts and licenses others (Imray, C-MAP, Navionics, Garmin) to use its cartography?",
+      "a": "The United Kingdom Hydrographic Office (UKHO)."
+    },
+    {
+      "id": "02-003",
+      "q": "Who are the two major publishers of paper charts for the British Isles?",
+      "a": "The UKHO (Admiralty charts) and Imray; Imray charts are printed on waterproof paper."
+    },
+    {
+      "id": "02-004",
+      "q": "What does the chart title tell you?",
+      "a": "The general area covered by the chart, together with key information beneath it such as scale, units of depth and datum."
+    },
+    {
+      "id": "02-005",
+      "q": "Where is a chart's catalogue (reference) number printed?",
+      "a": "At the corners of the chart, typically top left and bottom right."
+    },
+    {
+      "id": "02-006",
+      "q": "How are corrections to UK paper charts distributed?",
+      "a": "Via Admiralty Notices to Mariners, published by the UKHO, available on paper subscription or free online; port and harbour authorities also publish local notices."
+    },
+    {
+      "id": "02-007",
+      "q": "How can you tell how up to date a paper chart is?",
+      "a": "From the edition date and the list of Notices to Mariners numbers printed at the bottom left, showing the corrections applied."
+    },
+    {
+      "id": "02-008",
+      "q": "Why should you be cautious about the currency of leisure electronic charts?",
+      "a": "Corrections are not published as regularly as Notices to Mariners, and it can be very difficult or impossible to discover how up to date an electronic chart is."
+    },
+    {
+      "id": "02-009",
+      "q": "What does a chart scale of 1:150,000 mean?",
+      "a": "The chart is one one-hundred-and-fifty-thousandth of the size of the area it represents."
+    },
+    {
+      "id": "02-010",
+      "q": "Which shows more detail: a large scale chart or a small scale chart?",
+      "a": "A large scale chart (e.g. 1:5,000 rather than 1:150,000); it makes things look large and is preferred for pilotage and close-quarters navigation."
+    },
+    {
+      "id": "02-011",
+      "q": "What is the rule for choosing chart scale?",
+      "a": "Always use the largest scale chart appropriate to your current needs; small scale charts are for passage planning and progress plotting."
+    },
+    {
+      "id": "02-012",
+      "q": "How is the availability of a larger scale chart indicated on a small scale chart?",
+      "a": "By a magenta box outlining the area, with the larger scale chart's number written beside it."
+    },
+    {
+      "id": "02-013",
+      "q": "What does a source data diagram on a chart tell you?",
+      "a": "When the different parts of the charted area were last surveyed; some areas may not have been surveyed for a century or more."
+    },
+    {
+      "id": "02-014",
+      "q": "Why can positions on charts based on old surveys disagree with GPS positions?",
+      "a": "Old triangulation surveys were accurate relative to their own datum point, but the datum itself (often fixed astronomically) could be significantly in error, so features may not be where the chart says."
+    },
+    {
+      "id": "02-015",
+      "q": "Why might seabed surveys conducted before about 1990 have missed underwater obstructions?",
+      "a": "They used lead line (pre-1940) or single-beam echo sounder (from about 1940), which could miss rocks between sweeps; multibeam surveying only arrived in the 1990s."
+    },
+    {
+      "id": "02-016",
+      "q": "What is a horizontal (map) datum?",
+      "a": "The reference point or system from which positions on a chart are measured; the same place has different coordinates under different datums."
+    },
+    {
+      "id": "02-017",
+      "q": "What shape is the Earth?",
+      "a": "An oblate spheroid, slightly squashed at the poles, with surface irregularities, so there is no geometrically precise centre for a common datum."
+    },
+    {
+      "id": "02-018",
+      "q": "What is WGS84?",
+      "a": "World Geodetic System 1984, the latest international standard horizontal datum to which charts are gradually being redrawn."
+    },
+    {
+      "id": "02-019",
+      "q": "What must you check when using GPS positions with a paper chart?",
+      "a": "That the GPS is set to the same datum as the chart; if the chart's datum is not offered, apply manual corrections to the lat/long before plotting."
+    },
+    {
+      "id": "02-020",
+      "q": "What units have UK Admiralty charts used for depths and heights?",
+      "a": "Fathoms and feet from 1800 to 1968; since 1968 they have gradually been converted to metres, though some fathoms charts remain. US charts use feet."
+    },
+    {
+      "id": "02-021",
+      "q": "How many feet are in one fathom?",
+      "a": "Six feet."
+    },
+    {
+      "id": "02-022",
+      "q": "What is a sounding on a chart?",
+      "a": "A charted depth figure, measured below chart datum; it should be the least depth ever experienced at that point."
+    },
+    {
+      "id": "02-023",
+      "q": "What is chart datum?",
+      "a": "The hypothetical sea level from which charted depths are measured, usually (but not always) based on the lowest astronomical tide. It is not the same as the horizontal position datum."
+    },
+    {
+      "id": "02-024",
+      "q": "How do you find the actual depth of water at a charted sounding?",
+      "a": "Add the current height of tide to the charted depth."
+    },
+    {
+      "id": "02-025",
+      "q": "How is a depth of 13.4 metres written on a chart?",
+      "a": "As 13 with a subscript 4; the decimal point is omitted and the decimal figure is subscripted."
+    },
+    {
+      "id": "02-026",
+      "q": "What is a depth contour line on a chart?",
+      "a": "A line joining points of equal depth at chart datum, helping visualise the shape of the seabed; contour depths vary with chart scale."
+    },
+    {
+      "id": "02-027",
+      "q": "On an Admiralty chart, what do green areas represent?",
+      "a": "Drying areas such as beaches, mudflats and rocks that are sometimes covered and sometimes uncovered by the sea."
+    },
+    {
+      "id": "02-028",
+      "q": "On an Admiralty chart, what do the dark blue, light blue and white sea areas indicate?",
+      "a": "Dark blue is the shallowest water, light blue shallow water and white deeper water; the actual depth bands vary between charts, so check each chart."
+    },
+    {
+      "id": "02-029",
+      "q": "What does the buff (yellow) colour on an Admiralty chart represent?",
+      "a": "Land, the seaward edge of which corresponds to the level of the highest tide."
+    },
+    {
+      "id": "02-030",
+      "q": "How is a drying height shown on a chart and what does it mean?",
+      "a": "As an underlined figure; it is the height the point stands above chart datum, so the tide must rise by that amount before the point is just covered."
+    },
+    {
+      "id": "02-031",
+      "q": "Where can you find a full set of chart symbols and abbreviations?",
+      "a": "Admiralty publication Chart 5011 (from chandlers and chart agents) or US Chart No. 1, which is free."
+    },
+    {
+      "id": "02-032",
+      "q": "On a chart, what does a star symbol with a magenta teardrop indicate?",
+      "a": "A major light: the star marks the lighthouse position and the magenta teardrop shows it is lit at night; the teardrop's direction has no relevance."
+    },
+    {
+      "id": "02-033",
+      "q": "What are the two formats of electronic chart?",
+      "a": "Raster charts, which are exact copies of the equivalent paper charts, and vector charts, which are built from layers of information and may use different symbols."
+    },
+    {
+      "id": "02-034",
+      "q": "What are parallels of latitude and meridians of longitude?",
+      "a": "Parallels of latitude are horizontal lines parallel to the equator; meridians of longitude are vertical lines converging at the poles."
+    },
+    {
+      "id": "02-035",
+      "q": "How is latitude measured?",
+      "a": "As the angle north or south of the equator, from 0 degrees at the equator to 90 degrees at each pole."
+    },
+    {
+      "id": "02-036",
+      "q": "How is longitude measured?",
+      "a": "As the angle east or west of the prime (Greenwich) meridian, from 0 degrees up to 180 degrees either side."
+    },
+    {
+      "id": "02-037",
+      "q": "On a Mercator projection, what compromise preserves the shape of land masses?",
+      "a": "Meridians are drawn parallel instead of converging, so the north-south distance between parallels of latitude progressively increases towards the poles."
+    },
+    {
+      "id": "02-038",
+      "q": "What is the correct form for stating a position by latitude and longitude?",
+      "a": "Latitude first, then longitude, e.g. 46 degrees 21.4 minutes N, 005 degrees 45.8 minutes W."
+    },
+    {
+      "id": "02-039",
+      "q": "Why is latitude written with two digits of degrees but longitude with three?",
+      "a": "Maximum latitude is 90 degrees, needing two digits; maximum longitude is 180 degrees, needing three, with leading zeros used for clarity."
+    },
+    {
+      "id": "02-040",
+      "q": "How do degrees, minutes and nautical miles of latitude relate?",
+      "a": "One degree of latitude equals 60 nautical miles; there are 60 minutes in a degree, and one minute of latitude equals one nautical mile."
+    },
+    {
+      "id": "02-041",
+      "q": "What is the internationally agreed standard length of a nautical mile?",
+      "a": "1,852 metres, adopted as the average because the actual length of a minute of latitude varies, shorter at the equator and longer at the poles."
+    },
+    {
+      "id": "02-042",
+      "q": "What is a cable?",
+      "a": "One tenth of a nautical mile, used for distances of less than a mile; originally the standard length of a ship's anchor rope."
+    },
+    {
+      "id": "02-043",
+      "q": "Which scale on the chart is used to measure distance, and why?",
+      "a": "Only the latitude scale, ideally at about the same latitude as the distance measured; never the longitude scale, because meridians are not a constant distance apart."
+    },
+    {
+      "id": "02-044",
+      "q": "What is a knot?",
+      "a": "One nautical mile per hour, the nautical unit of speed."
+    },
+    {
+      "id": "02-045",
+      "q": "State the distance, speed and time formulas used in navigation.",
+      "a": "Distance (NM) = speed (knots) x time (hours); speed = distance / time; time = distance / speed."
+    },
+    {
+      "id": "02-046",
+      "q": "How do you convert decimal hours to hours and minutes?",
+      "a": "Subtract the whole hours and multiply the decimal part by 60, e.g. 1.43 hours = 1 hour 26 minutes."
+    },
+    {
+      "id": "02-047",
+      "q": "What is the difference between a bearing and a heading?",
+      "a": "A bearing is the direction of an object from your position or between two objects; a heading is the direction in which your boat is travelling."
+    },
+    {
+      "id": "02-048",
+      "q": "Why are bearings always spoken and written with three digits?",
+      "a": "To avoid miscommunication, e.g. 090 rather than 90, which could be misheard as 19 degrees."
+    },
+    {
+      "id": "02-049",
+      "q": "What is a reciprocal bearing and how is it calculated?",
+      "a": "A bearing in the exactly opposite direction, differing by 180 degrees; the reciprocal of 140 degrees is 320 degrees."
+    },
+    {
+      "id": "02-050",
+      "q": "When giving a position as a distance and bearing, from where is it given?",
+      "a": "From the fixed charted object towards the vessel, e.g. 2 miles 225 degrees from the Needles; a fix is marked on the chart as a circle with a cross in it."
+    },
+    {
+      "id": "02-051",
+      "q": "To what north are charts orientated, and how should a bearing measured from the chart grid be written?",
+      "a": "Charts are orientated to true north (the geographic pole); a bearing measured with the plotter aligned to the chart grid is a true bearing, written with a T, e.g. 090 T."
+    },
+    {
+      "id": "02-052",
+      "q": "Where is the precise charted position of a buoy?",
+      "a": "At the small circle drawn at the base of the buoy symbol."
+    },
+    {
+      "id": "02-053",
+      "q": "What is a position line?",
+      "a": "A line drawn on the chart along a known bearing from an object; the vessel lies somewhere along it, and adding a distance fixes the position on the line."
+    },
+    {
+      "id": "02-054",
+      "q": "How often are nautical almanacs published, and which is the standard for British leisure sailors in Western Europe?",
+      "a": "Annually; Reeds Nautical Almanac, containing tide tables, harbour chartlets, waypoints, weather, radio, rules of the road and more."
+    },
+    {
+      "id": "02-055",
+      "q": "What is a pilot book and what does it provide?",
+      "a": "Also called sailing directions, a book carried for each cruising area giving seasonal weather statistics, sailing directions, large-scale chartlets, recommended tracks, anchoring suggestions and local rules."
+    }
+  ]
+}

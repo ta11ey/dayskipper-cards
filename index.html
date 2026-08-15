@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#0f1419">
+<title>Day Skipper Cards</title>
+<style>
+:root{color-scheme:dark;
+  --bg:#0f1419;--panel:#1a2129;--border:#2a3441;--text:#e8eaed;--dim:#8b949e;
+  --blue:#4f8ef7;--green:#3fb950;--red:#f85149;--amber:#d29922}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;height:100%}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+  background:var(--bg);color:var(--text);display:flex;flex-direction:column;
+  padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+header{padding:16px 20px 8px;display:flex;align-items:center;gap:10px}
+header h1{font-size:17px;margin:0;flex:1;font-weight:600}
+header button{background:none;border:none;color:var(--blue);font-size:15px;cursor:pointer;padding:6px}
+#screen{flex:1;overflow-y:auto;padding:8px 16px 24px}
+.deck{display:flex;align-items:center;gap:14px;width:100%;text-align:left;
+  background:var(--panel);border:1px solid var(--border);border-radius:14px;
+  padding:14px 16px;margin-bottom:10px;color:inherit;font:inherit;cursor:pointer}
+.deck:active{border-color:var(--blue)}
+.deck .nn{font-size:20px;font-weight:700;color:var(--blue);min-width:30px}
+.deck .info{flex:1;min-width:0}
+.deck .name{display:block;font-size:15px;margin-bottom:6px}
+.deck .bar{display:block;height:5px;background:var(--border);border-radius:3px;overflow:hidden}
+.deck .bar i{display:block;height:100%;background:var(--green);border-radius:3px;transition:width .2s}
+#screen>*{max-width:640px;margin-left:auto;margin-right:auto}
+.deck .stat{font-size:12px;color:var(--dim);white-space:nowrap}
+#card{background:var(--panel);border:1px solid var(--border);border-radius:18px;
+  min-height:46vh;display:flex;flex-direction:column;align-items:center;justify-content:center;
+  padding:26px 22px;cursor:pointer;user-select:none;-webkit-user-select:none}
+#card .side{font-size:12px;letter-spacing:.12em;color:var(--dim);margin-bottom:14px;text-transform:uppercase}
+#card .body{font-size:clamp(17px,4.5vw,22px);line-height:1.45;text-align:center;white-space:pre-line}
+#card.answer{border-color:var(--blue)}
+#meta{display:flex;justify-content:space-between;font-size:13px;color:var(--dim);margin:14px 2px 10px}
+#actions{display:flex;gap:12px;margin-top:14px}
+#actions button{flex:1;font-size:17px;font-weight:600;padding:16px;border-radius:14px;border:none;cursor:pointer}
+#miss{background:#3d1d20;color:var(--red)}
+#hit{background:#1c3524;color:var(--green)}
+#flipHint{text-align:center;color:var(--dim);font-size:13px;margin-top:14px}
+.pill{display:inline-block;background:var(--border);border-radius:10px;padding:2px 9px;font-size:12px;color:var(--dim)}
+.done{ text-align:center;padding:40px 20px}
+.done .big{font-size:44px;margin-bottom:12px}
+.done p{color:var(--dim)}
+.btn{display:inline-block;background:var(--panel);border:1px solid var(--border);color:var(--text);
+  font-size:15px;padding:12px 22px;border-radius:12px;cursor:pointer;margin:6px}
+.btn.primary{background:var(--blue);border-color:var(--blue);color:#fff}
+#settings{padding:8px 4px}
+#settings h3{font-size:14px;color:var(--dim);font-weight:600;margin:18px 0 8px}
+.opt{display:flex;gap:8px}
+.opt button{flex:1;padding:12px;border-radius:10px;border:1px solid var(--border);background:var(--panel);color:var(--text);font-size:15px;cursor:pointer}
+.opt button.on{background:var(--blue);border-color:var(--blue);color:#fff}
+.danger{color:var(--red)!important}
+footer{text-align:center;color:var(--dim);font-size:11px;padding:6px 0 10px}
+</style>
+</head>
+<body>
+<header>
+  <button id="back" style="display:none">&#8592; Decks</button>
+  <h1 id="title">Day Skipper Cards</h1>
+  <button id="gear">&#9881;</button>
+</header>
+<div id="screen"></div>
+<footer id="foot"></footer>
+<script>
+const XKEY='dsc-x', PKEY=d=>'dsc-p-'+d;   // X = corrects to retire; P = per-deck progress
+let decks=[], deck=null, queue=[], cur=null, flipped=false;
+const $=id=>document.getElementById(id);
+const screenEl=$('screen');
+
+const getX=()=>+(localStorage.getItem(XKEY)||3);
+const prog=nn=>JSON.parse(localStorage.getItem(PKEY(nn))||'{}');
+const saveProg=(nn,p)=>localStorage.setItem(PKEY(nn),JSON.stringify(p));
+
+async function boot(){
+  decks=await (await fetch('decks/index.json')).json();
+  const want=new URLSearchParams(location.search).get('deck');
+  const d=want&&decks.find(x=>x.nn===want);
+  d?openDeck(d):showDecks();
+}
+
+function showDecks(){
+  deck=null;
+  $('back').style.display='none';
+  $('title').textContent='Day Skipper Cards';
+  $('foot').textContent='tap a deck · cards retire after '+getX()+' correct answers';
+  screenEl.innerHTML='';
+  decks.forEach(d=>{
+    const p=prog(d.nn), X=getX();
+    const learned=Object.values(p).filter(v=>v>=X).length;
+    const el=document.createElement('button');
+    el.className='deck';
+    el.innerHTML=`<span class="nn">${d.nn}</span>
+      <span class="info"><span class="name">${d.title}</span>
+      <span class="bar"><i style="width:${d.count?100*learned/d.count:0}%"></i></span></span>
+      <span class="stat">${learned}/${d.count}</span>`;
+    el.onclick=()=>openDeck(d);
+    screenEl.appendChild(el);
+  });
+}
+
+async function openDeck(d){
+  const data=await (await fetch('decks/'+d.nn+'.json')).json();
+  deck={...d,cards:data.cards};
+  buildQueue();
+  $('back').style.display='';
+  $('title').textContent=d.nn+' · '+d.title;
+  nextCard();
+}
+
+function buildQueue(){
+  const p=prog(deck.nn), X=getX();
+  queue=deck.cards.filter(c=>(p[c.id]||0)<X);
+  for(let i=queue.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[queue[i],queue[j]]=[queue[j],queue[i]]}
+}
+
+function nextCard(){
+  if(!queue.length){return endScreen()}
+  cur=queue.shift(); flipped=false;
+  render();
+}
+
+function render(){
+  const p=prog(deck.nn), X=getX(), left=queue.length+1;
+  const streak=p[cur.id]||0;
+  screenEl.innerHTML=`
+    <div id="meta"><span>${left} to go</span><span class="pill">${streak}/${X} correct</span></div>
+    <div id="card" class="${flipped?'answer':''}">
+      <div class="side">${flipped?'Answer':'Question'}</div>
+      <div class="body">${flipped?cur.a:cur.q}</div>
+    </div>
+    ${flipped
+      ? `<div id="actions"><button id="miss">&#10007; Missed</button><button id="hit">&#10003; Got it</button></div>`
+      : `<div id="flipHint">tap card to reveal answer</div>`}`;
+  $('card').onclick=()=>{ if(!flipped){flipped=true;render()} };
+  if(flipped){
+    $('miss').onclick=()=>grade(false);
+    $('hit').onclick=()=>grade(true);
+  }
+  $('foot').textContent=deck.nn+' · '+deck.title;
+}
+
+function grade(ok){
+  const p=prog(deck.nn), X=getX();
+  if(ok){ p[cur.id]=(p[cur.id]||0)+1 }
+  else { p[cur.id]=0; queue.splice(Math.min(3+Math.floor(Math.random()*3),queue.length),0,cur) }
+  saveProg(deck.nn,p);
+  if(ok&&p[cur.id]<X) queue.push(cur);   // seen again later this session until retired
+  nextCard();
+}
+
+function endScreen(){
+  screenEl.innerHTML=`<div class="done"><div class="big">&#9875;</div>
+    <p><b>Deck complete!</b><br>Every card answered correctly ${getX()} times.</p>
+    <button class="btn primary" id="again">Study again</button>
+    <button class="btn" id="toDecks">All decks</button></div>`;
+  $('again').onclick=()=>{saveProg(deck.nn,{});buildQueue();nextCard()};
+  $('toDecks').onclick=showDecks;
+}
+
+$('back').onclick=showDecks;
+$('gear').onclick=()=>{
+  const X=getX();
+  $('back').style.display='';
+  $('title').textContent='Settings';
+  screenEl.innerHTML=`<div id="settings">
+    <h3>Correct answers to retire a card</h3>
+    <div class="opt">${[2,3,5].map(n=>`<button data-x="${n}" class="${n===X?'on':''}">${n}</button>`).join('')}</div>
+    <h3>Danger zone</h3>
+    <button class="btn danger" id="wipe">Reset all progress</button>
+  </div>`;
+  document.querySelectorAll('.opt button').forEach(b=>b.onclick=()=>{
+    localStorage.setItem(XKEY,b.dataset.x);$('gear').onclick();
+  });
+  $('wipe').onclick=()=>{
+    if(confirm('Reset progress on every deck?')){
+      decks.forEach(d=>localStorage.removeItem(PKEY(d.nn)));showDecks();
+    }
+  };
+};
+boot();
+</script>
+</body>
+</html>

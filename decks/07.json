@@ -1,0 +1,181 @@
+{
+  "nn": "07",
+  "title": "Dead Reckoning & Estimated Position",
+  "cards": [
+    {
+      "id": "07-001",
+      "q": "What is a dead reckoning (DR) position?",
+      "a": "A position worked up from only the course steered and the distance travelled through the water as shown by the log."
+    },
+    {
+      "id": "07-002",
+      "q": "What is an estimated position (EP)?",
+      "a": "A refinement of the DR position that also takes account of leeway and the tidal stream."
+    },
+    {
+      "id": "07-003",
+      "q": "What is the key difference between a DR position and an EP?",
+      "a": "A DR uses only course steered and log distance; an EP adds the effects of leeway and tidal stream."
+    },
+    {
+      "id": "07-004",
+      "q": "In chartwork, how is the water track marked?",
+      "a": "With one arrow on the line."
+    },
+    {
+      "id": "07-005",
+      "q": "In chartwork, how is the ground track (course over ground) marked?",
+      "a": "With two arrows on the line."
+    },
+    {
+      "id": "07-006",
+      "q": "In chartwork, how is the tidal set and drift (tidal vector) marked?",
+      "a": "With three arrows on the line."
+    },
+    {
+      "id": "07-007",
+      "q": "What is the chartwork symbol for a dead reckoning position?",
+      "a": "A short line struck across the heading (water track) line."
+    },
+    {
+      "id": "07-008",
+      "q": "What is the chartwork symbol for an estimated position?",
+      "a": "A triangle with a dot."
+    },
+    {
+      "id": "07-009",
+      "q": "What is the chartwork symbol for a fix?",
+      "a": "A circle with a dot."
+    },
+    {
+      "id": "07-010",
+      "q": "What is the chartwork symbol for a waypoint?",
+      "a": "A square with horizontal and vertical lines running through it."
+    },
+    {
+      "id": "07-011",
+      "q": "What is the water track?",
+      "a": "The boat's actual track through the water, i.e. the heading adjusted for leeway."
+    },
+    {
+      "id": "07-012",
+      "q": "What is the ground track?",
+      "a": "The direction the vessel actually travels over the ground, also called course over ground (COG)."
+    },
+    {
+      "id": "07-013",
+      "q": "What is leeway?",
+      "a": "The sideways effect of the wind on the boat, measured in degrees between the heading and the water track."
+    },
+    {
+      "id": "07-014",
+      "q": "If the wind is on the port side, how do you apply leeway to the true course?",
+      "a": "Add the leeway angle."
+    },
+    {
+      "id": "07-015",
+      "q": "If the wind is on the starboard side, how do you apply leeway to the true course?",
+      "a": "Subtract the leeway angle."
+    },
+    {
+      "id": "07-016",
+      "q": "In which direction does leeway always push the boat?",
+      "a": "Away from the wind (leeway is always from the wind)."
+    },
+    {
+      "id": "07-017",
+      "q": "On which point of sail is leeway at a maximum?",
+      "a": "Beating to windward, when there is less lateral resistance on the keel."
+    },
+    {
+      "id": "07-018",
+      "q": "When does a sailing boat make no leeway?",
+      "a": "Only when the wind is dead aft; leeway also becomes much less significant with the wind abaft the beam."
+    },
+    {
+      "id": "07-019",
+      "q": "How large can leeway be, and what does it depend on?",
+      "a": "From a few degrees up to 20 degrees or more in heavy weather, depending on draft, hull design, windage, sails and helming."
+    },
+    {
+      "id": "07-020",
+      "q": "In RYA exercises and the exam, how do you know how much leeway to allow?",
+      "a": "You are told the leeway figure to use; there is no catch-all formula."
+    },
+    {
+      "id": "07-021",
+      "q": "What must you do to a compass or magnetic course before plotting it on the chart?",
+      "a": "Convert it to true (apply variation, and deviation if any)."
+    },
+    {
+      "id": "07-022",
+      "q": "What is the order of corrections to obtain the water track from the course steered?",
+      "a": "Convert the compass/magnetic course to true using variation, then apply the leeway angle."
+    },
+    {
+      "id": "07-023",
+      "q": "How do you find the distance run through the water for an EP plot?",
+      "a": "Take the difference between the two log readings, e.g. log 8.5 minus log 2.5 gives 6 miles run."
+    },
+    {
+      "id": "07-024",
+      "q": "Which scale on the chart do you use to measure distance with dividers?",
+      "a": "The nearest latitude scale."
+    },
+    {
+      "id": "07-025",
+      "q": "Where do you find the tidal stream data for plotting an EP?",
+      "a": "From the tidal stream atlas or the tidal diamonds table on the chart."
+    },
+    {
+      "id": "07-026",
+      "q": "From which point on the plot is the tidal vector drawn when working up an EP?",
+      "a": "From the end of the water track line, at the DR position (course corrected for leeway and distance run marked off)."
+    },
+    {
+      "id": "07-027",
+      "q": "What does the length of the tidal vector represent?",
+      "a": "The distance a free-floating object would drift in the period being plotted, i.e. the tidal rate multiplied by the time."
+    },
+    {
+      "id": "07-028",
+      "q": "What common mistake must you avoid when plotting the tidal vector with a plotter?",
+      "a": "Plotting the bearing in the wrong direction; use the direction-of-bearing arrow on the plotter."
+    },
+    {
+      "id": "07-029",
+      "q": "What information should be noted on the chart alongside an estimated position?",
+      "a": "The time and the log reading."
+    },
+    {
+      "id": "07-030",
+      "q": "How do you adjust the tidal vector when plotting an EP for only 30 minutes?",
+      "a": "Use half the hourly tidal rate, e.g. a 2.2 knot stream gives a 1.1 mile vector."
+    },
+    {
+      "id": "07-031",
+      "q": "Can an estimated position be plotted for a period longer than one hour?",
+      "a": "Yes; add a tidal vector for each hour of tide. Geometrically it gives the same result as plotting separate one-hour EPs."
+    },
+    {
+      "id": "07-032",
+      "q": "What simple pencil tip helps you apply leeway in the correct direction?",
+      "a": "Draw an arrow on the chart showing the wind direction relative to the boat's heading."
+    },
+    {
+      "id": "07-033",
+      "q": "Which port's tide tables must you use when working with a tidal stream atlas?",
+      "a": "The reference port to which the tidal stream atlas data relate (e.g. Victoria in the RYA training almanac)."
+    },
+    {
+      "id": "07-034",
+      "q": "How do you decide whether to use the spring or neap rate from the tidal stream atlas?",
+      "a": "Compare the day's tidal range with the mean ranges box on the tidal curve."
+    },
+    {
+      "id": "07-035",
+      "q": "What is a predicted (forward) estimated position used for?",
+      "a": "Projecting your future ground track from predicted boat speed and tide, to forecast arrival and warn of dangers ahead; something GPS alone does not give."
+    }
+  ]
+}

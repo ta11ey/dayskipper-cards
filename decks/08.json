@@ -1,0 +1,231 @@
+{
+  "nn": "08",
+  "title": "Course to Steer",
+  "cards": [
+    {
+      "id": "08-001",
+      "q": "What is a waypoint?",
+      "a": "A position you select on the chart and navigate towards; you can use a single waypoint or a series of them to build a route."
+    },
+    {
+      "id": "08-002",
+      "q": "Why is simply steering the initial bearing towards a waypoint unlikely to get you there in a tidal stream?",
+      "a": "The tide pushes the boat off the intended track, so it drifts downtide and may end up off course or in danger."
+    },
+    {
+      "id": "08-003",
+      "q": "What is the ground track?",
+      "a": "The movement of the boat over the seabed, also called Course Over the Ground (COG)."
+    },
+    {
+      "id": "08-004",
+      "q": "What is the course to steer (CTS)?",
+      "a": "The heading applied to offset the effect of the tidal stream so the boat travels along the intended ground track."
+    },
+    {
+      "id": "08-005",
+      "q": "How does a rowing boat cross a fast-flowing river in a straight line?",
+      "a": "By pointing into the current to offset its effect, crabbing or ferry gliding straight across while heading upstream."
+    },
+    {
+      "id": "08-006",
+      "q": "What is meant by shaping a course?",
+      "a": "Allowing for the tidal stream in advance to calculate a course to steer so the ground track corresponds with the direction you want to go."
+    },
+    {
+      "id": "08-007",
+      "q": "What is the danger of repeatedly altering heading towards the destination instead of pre-planning a course to steer?",
+      "a": "You sail a longer curved route and the vessel may veer into danger."
+    },
+    {
+      "id": "08-008",
+      "q": "How does a tidal stream from dead ahead affect boat speed?",
+      "a": "It slows you down by the same amount as the speed of the tidal stream."
+    },
+    {
+      "id": "08-009",
+      "q": "How does a tidal stream from directly astern affect boat speed?",
+      "a": "It speeds you up by the same amount as the speed of the tidal stream."
+    },
+    {
+      "id": "08-010",
+      "q": "What is the key difference between an estimated position and a course to steer?",
+      "a": "An EP is worked up after the fact, when the tide has already pushed you off course; a CTS is calculated before setting off so you can allow for the tide in advance."
+    },
+    {
+      "id": "08-011",
+      "q": "When is the tidal vector applied in a course to steer plot, compared with an EP plot?",
+      "a": "In a CTS the tide is added at the start (CTS: Tide at Start); in an EP it is added at the end."
+    },
+    {
+      "id": "08-012",
+      "q": "How do you begin a course to steer plot on the chart?",
+      "a": "With a fix, marked with the time and log reading."
+    },
+    {
+      "id": "08-013",
+      "q": "What is the first line drawn in a course to steer plot?",
+      "a": "A line from the starting fix towards and beyond the destination; this is the intended ground track."
+    },
+    {
+      "id": "08-014",
+      "q": "Why must the ground track line be drawn beyond the destination, even over land?",
+      "a": "The boat speed arc may fall short of or go beyond the destination depending on boat speed and the set and drift of the tide, so the plot could not otherwise be completed."
+    },
+    {
+      "id": "08-015",
+      "q": "How many arrows mark the ground track line?",
+      "a": "Two arrows, like two feet on the ground."
+    },
+    {
+      "id": "08-016",
+      "q": "How many arrows mark the tidal vector?",
+      "a": "Three arrows."
+    },
+    {
+      "id": "08-017",
+      "q": "How many arrows mark the water track (course to steer) line?",
+      "a": "One arrow."
+    },
+    {
+      "id": "08-018",
+      "q": "How do you decide how many hours of tidal vector to plot?",
+      "a": "Measure the distance from start to destination and divide by likely boat speed to estimate passage time, e.g. 5.8 miles at 6 knots is roughly 1 hour, so use 1 hour of tide."
+    },
+    {
+      "id": "08-019",
+      "q": "Where do you obtain the tidal stream direction and rate for a course to steer?",
+      "a": "From the tidal stream atlas or the tidal diamonds table, for the hour in question."
+    },
+    {
+      "id": "08-020",
+      "q": "How do you plot the tidal rate on the tidal vector line?",
+      "a": "Measure the rate in miles (e.g. 2.1 knots = 2.1 miles) from the nearest latitude scale with dividers and mark it along the tidal direction line."
+    },
+    {
+      "id": "08-021",
+      "q": "What does the tidal vector on a CTS plot represent?",
+      "a": "Where the vessel would drift during that hour if it were stationary in the water and carried by the tide alone."
+    },
+    {
+      "id": "08-022",
+      "q": "After plotting the tidal vector, how is boat speed applied in a CTS plot?",
+      "a": "Using dividers, arc one hour of anticipated boat speed from the end of the tidal vector to where it crosses the intended ground track line."
+    },
+    {
+      "id": "08-023",
+      "q": "In a CTS plot, what is the 'don't join the dots' mistake?",
+      "a": "Drawing a line from the end of the tidal vector straight to the destination waypoint instead of to where the boat speed arc crosses the ground track; that line would not represent one hour of boat speed."
+    },
+    {
+      "id": "08-024",
+      "q": "In a one-hour CTS triangle from fix A, tide end C and arc intersection D, what does each side represent?",
+      "a": "A to C is one hour of tide, C to D is one hour of boat speed, and A to D is one hour of distance travelled over the ground."
+    },
+    {
+      "id": "08-025",
+      "q": "What is the water track in a CTS plot?",
+      "a": "The line from the end of the tidal vector to where the boat speed arc crosses the ground track; its bearing is the course to steer through the water."
+    },
+    {
+      "id": "08-026",
+      "q": "After measuring the course to steer in degrees true, what corrections must be applied?",
+      "a": "Apply variation to convert to a compass (magnetic) course, then make an allowance for leeway if sailing."
+    },
+    {
+      "id": "08-027",
+      "q": "How do you apply variation to a true course to steer?",
+      "a": "Error West Compass Best: add westerly variation to the true course; Error East Compass Least: subtract easterly variation. E.g. 017 T with 6 W variation gives 023 M."
+    },
+    {
+      "id": "08-028",
+      "q": "What is leeway?",
+      "a": "The amount the vessel is pushed downwind by the force of the wind."
+    },
+    {
+      "id": "08-029",
+      "q": "How large can leeway be?",
+      "a": "From several degrees up to as much as 20 degrees in heavy weather, depending on the point of sail and the yacht's design; in exercises and the exam the amount is given."
+    },
+    {
+      "id": "08-030",
+      "q": "What is the rule for applying leeway to a course to steer?",
+      "a": "Wind on the port side: subtract the leeway angle; wind on the starboard side: add the angle."
+    },
+    {
+      "id": "08-031",
+      "q": "Is the leeway allowance plotted on the chart?",
+      "a": "No. It is applied numerically at the end of the calculation; drawing a wind arrow on the chart can help visualise whether to add or subtract."
+    },
+    {
+      "id": "08-032",
+      "q": "If the tidal stream is pushing you towards the destination, how do SOG and passage time compare with the plan?",
+      "a": "Speed over the ground is greater than speed through the water, the passage takes less than the plotted hour, and you simply stop on arrival."
+    },
+    {
+      "id": "08-033",
+      "q": "If the tidal stream is setting against you, how do SOG and passage time compare?",
+      "a": "Speed over the ground is less than speed through the water and the passage takes just over the plotted hour; the tide difference for the extra few minutes is negligible and ignored."
+    },
+    {
+      "id": "08-034",
+      "q": "Does it matter if parts of a CTS plot cross land or hazards on the chart?",
+      "a": "No. The construction is purely geometric; only the intended ground track line relates to the vessel's actual progress over the ground."
+    },
+    {
+      "id": "08-035",
+      "q": "What is the reciprocal of a bearing and what is it used for?",
+      "a": "The bearing plus or minus 180 degrees, i.e. viewed from the opposite direction; it is used to plot your position outward from a waypoint, e.g. the reciprocal of 040 is 220."
+    },
+    {
+      "id": "08-036",
+      "q": "When taking tidal stream times from tide tables, what adjustment is needed for times in the non-shaded area?",
+      "a": "Add one hour for Daylight Saving Time, e.g. HW 1125 UT becomes 1225 DST."
+    },
+    {
+      "id": "08-037",
+      "q": "At Day Skipper level, which tidal rate do you use when the range is close to springs?",
+      "a": "Use the spring rate directly; interpolating rates between neaps and springs is taught at Yachtmaster level."
+    },
+    {
+      "id": "08-038",
+      "q": "How do you find speed over the ground from a one-hour CTS plot?",
+      "a": "Measure the distance from the fix to where the boat speed arc cuts the ground track (A to D); that distance covered in one hour is the SOG in knots."
+    },
+    {
+      "id": "08-039",
+      "q": "How do you calculate the ETA at the destination from a CTS plot?",
+      "a": "Time equals distance divided by speed: total ground distance divided by SOG, times 60 for minutes, e.g. 8.6 M at 6.8 knots gives 1 hour 16 minutes."
+    },
+    {
+      "id": "08-040",
+      "q": "How do you construct a CTS plot when the chart is too large-scale for a one-hour diagram?",
+      "a": "Scale it down to a half-hour diagram using half of each vector: half an hour of tide and half an hour of boat speed."
+    },
+    {
+      "id": "08-041",
+      "q": "In a half-hour CTS plot, how do you obtain speed over the ground for the ETA calculation?",
+      "a": "Double the measured A to D distance to get the SOG in knots, then divide total distance by that speed."
+    },
+    {
+      "id": "08-042",
+      "q": "How do you construct a CTS plot for a passage of more than one hour?",
+      "a": "Plot successive one-hour tidal vectors end to end (the stream is rarely constant), then arc off the same number of hours of boat speed from the end of the last tidal vector to the ground track."
+    },
+    {
+      "id": "08-043",
+      "q": "When the destination is in sight, how can you allow for the tide without a chart plot?",
+      "a": "Adjust the course so the destination stays on a constant bearing, or better still keep it on a transit, which is two objects in line with each other."
+    },
+    {
+      "id": "08-044",
+      "q": "When holding a constant bearing on a mark with the tide sweeping you down, what does an increasing bearing tell you?",
+      "a": "You are being swept downtide; turn to starboard to regain the intended ground track."
+    },
+    {
+      "id": "08-045",
+      "q": "When holding a constant bearing on a mark, what does a decreasing bearing tell you?",
+      "a": "You have overcompensated for the tide; turn to port to regain the intended ground track."
+    }
+  ]
+}
