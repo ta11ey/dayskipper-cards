@@ -5,277 +5,297 @@
     {
       "id": "09-001",
       "q": "What does a ship's log measure?",
-      "a": "Speed through the water and distance sailed through the water."
+      "a": "Speed and distance sailed through the water."
     },
     {
       "id": "09-002",
       "q": "Why is an underreading log dangerous?",
-      "a": "It can give the impression you are further from an approaching hazard than you actually are."
+      "a": "It can give the impression you are further from an approaching navigational hazard than you actually are."
     },
     {
       "id": "09-003",
       "q": "How do you calibrate a ship's log?",
-      "a": "Run between two charted features in opposite directions under power at slack water, average the two log distances, and compare with the charted distance to find the error."
+      "a": "Make two runs between two charted features in opposite directions at slack water, average the two log distances, and compare with the charted distance to find the error."
     },
     {
       "id": "09-004",
       "q": "How does an electronic depth sounder measure depth?",
-      "a": "It sends ultrasonic signals from a transducer to the seabed and times how long they take to be reflected back."
+      "a": "A transducer sends ultrasonic signals to the seabed and measures the time taken for the echo to be reflected back."
     },
     {
       "id": "09-005",
-      "q": "What are the two ways a depth sounder can be calibrated to display depth?",
-      "a": "From the waterline (depth of water) or from below the keel (clearance under keel)."
-    },
-    {
-      "id": "09-006",
       "q": "How do you calibrate a depth sounder?",
       "a": "At anchor over a flat bottom, take lead line readings abeam of the transducer on both sides, average them, and compare with the depth sounder reading to calculate the offset."
     },
     {
-      "id": "09-007",
+      "id": "09-006",
       "q": "What is apparent wind?",
-      "a": "The wind felt on a moving vessel, combining true wind with the wind created by the vessel's own motion."
+      "a": "The wind felt aboard a moving vessel, combining the true wind with the wind created by the vessel's own motion."
+    },
+    {
+      "id": "09-007",
+      "q": "What does GNSS stand for?",
+      "a": "Global Navigation Satellite System, the collective term covering GPS and other satellite positioning systems."
     },
     {
       "id": "09-008",
-      "q": "What is needed for a wind instrument to display true wind speed and direction?",
-      "a": "The instrument must be interfaced with a properly calibrated log so the vessel's own speed and heading can be subtracted from the apparent wind."
+      "q": "How does a GPS receiver establish a circle of position from one satellite?",
+      "a": "It measures the time taken for the satellite's signal to arrive, giving the distance to the satellite, which places the vessel somewhere on a circle at that range."
     },
     {
       "id": "09-009",
-      "q": "What does GNSS stand for?",
-      "a": "Global Navigation Satellite System, the collective term for all satellite positioning systems."
+      "q": "How does a GPS fix position using multiple satellites?",
+      "a": "Position lines (circles) from several satellites are combined, and the vessel is positioned where these lines intersect."
     },
     {
       "id": "09-010",
-      "q": "Name the four main satellite systems within GNSS.",
-      "a": "US Navstar GPS, Russian GLONASS, EU Galileo, and Chinese Baidu."
+      "q": "How many GPS satellites are typically needed for a confident, accurate fix?",
+      "a": "More than four; a fix from just three can give an area of uncertainty (a cocked hat)."
     },
     {
       "id": "09-011",
-      "q": "How many satellites make up the Navstar GPS constellation?",
-      "a": "24."
-    },
-    {
-      "id": "09-012",
-      "q": "How does a GPS receiver determine a circle of position from one satellite?",
-      "a": "It measures the time taken for the satellite's transmitted position and time signal to arrive, giving the range to the satellite; the vessel lies somewhere on the circle of that radius."
-    },
-    {
-      "id": "09-013",
-      "q": "How many satellites are generally needed for a confident GPS fix?",
-      "a": "More than four; a fix from only three can produce an area of uncertainty known as a cocked hat."
-    },
-    {
-      "id": "09-014",
-      "q": "How many GPS satellites are typically visible above the horizon at once?",
-      "a": "Up to twelve."
-    },
-    {
-      "id": "09-015",
-      "q": "How accurate is a typical multi-satellite GPS fix?",
-      "a": "Accurate to within a few metres, 95% of the time."
-    },
-    {
-      "id": "09-016",
-      "q": "What is satellite differential GPS?",
-      "a": "A system where fixed ground reference stations calculate local satellite errors and transmit correction signals, improving accuracy to around 3 to 5 metres."
-    },
-    {
-      "id": "09-017",
       "q": "What is HDOP?",
       "a": "Horizontal Dilution of Precision, a measure of position accuracy based on the angle of intersection of satellite range spheres."
     },
     {
+      "id": "09-012",
+      "q": "What HDOP value is considered excellent, and what range is good?",
+      "a": "2 or less is excellent; 2 to 5 is good. Receivers may reject fixes with HDOP between 5 and 10."
+    },
+    {
+      "id": "09-013",
+      "q": "Why should GPS positions be treated with caution relative to the chart?",
+      "a": "GPS positions can be more accurate than the underlying chart survey, giving a false impression of position certainty."
+    },
+    {
+      "id": "09-014",
+      "q": "What must you check to ensure a GPS position is consistent with the chart in use?",
+      "a": "That the GPS and the chart are working to the same datum, usually WGS84."
+    },
+    {
+      "id": "09-015",
+      "q": "Give three ways GPS positioning can fail or become unreliable on board.",
+      "a": "Aerial damage or water ingress, electrical connection failure, flat batteries, receiver fault, or degraded satellite accuracy."
+    },
+    {
+      "id": "09-016",
+      "q": "Why might GPS service be denied to civilian users?",
+      "a": "Military or defence agencies occasionally conduct exercises that deny GPS service to civilians for short periods."
+    },
+    {
+      "id": "09-017",
+      "q": "What should you record in the ship's logbook at regular intervals when using electronic navigation?",
+      "a": "Your GPS-derived position, course, and log reading, plotted on the chart, typically once per hour."
+    },
+    {
       "id": "09-018",
-      "q": "What HDOP value is considered excellent, and what range is considered good?",
-      "a": "2 or less is excellent; 2 to 5 is good."
+      "q": "In what two ways can a GPS give your position?",
+      "a": "By latitude and longitude, or by distance and bearing to a programmed waypoint."
     },
     {
       "id": "09-019",
-      "q": "What HDOP range will many GPS receivers reject a fix at?",
-      "a": "Between 5 and 10."
+      "q": "What is a waypoint?",
+      "a": "A latitude and longitude coordinate used as a navigational reference point, entered into the GPS to mark a passage start/end, a leg on a route, or to guide around hazards."
     },
     {
       "id": "09-020",
-      "q": "What chart datum should you confirm matches between your GPS and your paper chart?",
-      "a": "The datum, usually WGS84, since GPS positions can otherwise be inconsistent with the chart."
+      "q": "What should you do before using a waypoint from an almanac or other reference source?",
+      "a": "Plot it on the chart first to check it before entering or using it."
     },
     {
       "id": "09-021",
-      "q": "Give reasons GPS position information could be lost or fail.",
-      "a": "Aerial damage, water ingress, cable or connection failure, flat batteries, receiver fault, or deliberate denial of service (jamming/testing)."
+      "q": "Why should waypoint coordinates be checked and double-checked when entering your own?",
+      "a": "It is easy to enter an incorrect digit, which can place the waypoint in a dangerous location."
     },
     {
       "id": "09-022",
-      "q": "How often should you plot your GPS position on the chart and log your course and log reading as a general rule?",
-      "a": "At regular intervals, typically once per hour, so you can produce an estimated position if the electronics fail."
+      "q": "What is the 'active' waypoint?",
+      "a": "The waypoint currently being navigated towards using the GoTo function."
     },
     {
       "id": "09-023",
-      "q": "What is a waypoint?",
-      "a": "A latitude and longitude position plotted on the chart or from a reference source, stored in the GPS to mark a start, end, or leg of a route, or to guide around hazards."
+      "q": "Is it good practice to place a waypoint directly on a buoy or hazard you want to navigate towards?",
+      "a": "No. Waypoints should be plotted near, not on, a charted object or hazard, since steering directly for it risks collision with the mark and with other vessels converging on the same point."
     },
     {
       "id": "09-024",
-      "q": "What should you always do before relying on a waypoint entered into the GPS?",
-      "a": "Plot it on the chart first, or check the GPS bearing and distance to it against the chart, to confirm it was entered correctly."
+      "q": "What is a good practice for setting waypoints so you can confirm your arrival?",
+      "a": "Set them where arrival can be verified by other observations, such as a transit of a charted object crossing a contour line."
     },
     {
       "id": "09-025",
-      "q": "What is the active waypoint?",
-      "a": "The waypoint currently being navigated towards using the GPS GoTo function."
+      "q": "What does COG stand for on a GPS?",
+      "a": "Course Over Ground, the actual track the vessel is making over the seabed."
     },
     {
       "id": "09-026",
-      "q": "How can a compass rose be used with a GPS?",
-      "a": "By entering its centre position as an active waypoint, the GPS will continuously display range and bearing to it, allowing you to plot your position by taking the reciprocal bearing and distance from the rose's centre."
+      "q": "What does SOG stand for on a GPS, and how does it differ from a log's speed reading?",
+      "a": "Speed Over Ground, the vessel's speed relative to the seabed, as opposed to speed through the water measured by the log."
     },
     {
       "id": "09-027",
-      "q": "Why should waypoints be plotted near, rather than directly on, a charted hazard?",
-      "a": "Because navigating directly towards the waypoint could steer you straight into the very hazard you are trying to avoid."
+      "q": "What do BTW and DTW stand for?",
+      "a": "Bearing To Waypoint and Distance To Waypoint."
     },
     {
       "id": "09-028",
-      "q": "What does COG stand for and what does it mean?",
-      "a": "Course Over the Ground, the actual direction of travel of the vessel over the seabed."
+      "q": "What is cross-track error (XTE)?",
+      "a": "The distance the vessel is off to one side of the direct rhumb line to the waypoint."
     },
     {
       "id": "09-029",
-      "q": "What does SOG stand for and what does it mean?",
-      "a": "Speed Over Ground, the vessel's actual speed relative to the seabed."
+      "q": "Why is it dangerous to keep altering course to match the GPS bearing to waypoint (BTW) when there is tidal stream?",
+      "a": "BTW takes no account of tidal stream, so continually steering to match it can carry the vessel into danger, such as running aground, rather than staying on a safe track."
     },
     {
       "id": "09-030",
-      "q": "What does BTW stand for?",
-      "a": "Bearing To Waypoint, the direct bearing from the vessel's current position to the active waypoint."
+      "q": "How should cross-track error be used to counter tidal stream?",
+      "a": "Adjust heading to keep XTE at zero (stemming the tide), which keeps the vessel on the safe rhumb line rather than simply steering the bearing to waypoint."
     },
     {
       "id": "09-031",
-      "q": "What does DTW stand for?",
-      "a": "Distance To Waypoint, the direct distance from the vessel's current position to the active waypoint."
+      "q": "What is a cross-track error grid (XTE ladder) used for?",
+      "a": "It is a plotted grid on the chart that allows a GPS position (from XTE and DTW) to be quickly plotted while navigating towards a waypoint."
     },
     {
       "id": "09-032",
-      "q": "What does XTE stand for?",
-      "a": "Cross Track Error, the distance the vessel is off to one side of the intended track (rhumb line) to the waypoint."
+      "q": "What is a key limitation of following the bearing to waypoint (BTW) directly, as opposed to plotting a course to steer?",
+      "a": "BTW gives the shortest route direction only and does not account for hazards between the vessel and the waypoint or for tidal set, risking collision with obstructions on the direct line."
     },
     {
       "id": "09-033",
-      "q": "What is the rhumb line in the context of GPS navigation?",
-      "a": "The straight direct line from the start position to the waypoint."
+      "q": "How does an autopilot behave if asked to navigate to an active waypoint after the vessel has drifted off track?",
+      "a": "It turns onto a heading that returns to the intended track as quickly as possible, which can mean a sharp turn, not a heading matching COG or BTW."
     },
     {
       "id": "09-034",
-      "q": "Why is repeatedly steering to keep the Bearing To Waypoint constant potentially dangerous?",
-      "a": "BTW takes no account of tidal stream, so continually altering course towards it can curve you off the safe track and into hazards."
+      "q": "What precaution should be taken before letting an autopilot navigate to a waypoint after going off track?",
+      "a": "Reset the cross-track error first, having confirmed the rhumb line from the current position to the waypoint is safe."
     },
     {
       "id": "09-035",
-      "q": "What does maintaining zero Cross Track Error achieve?",
-      "a": "It keeps the vessel stemming the tide along the intended rhumb line to the waypoint, rather than being carried off track."
+      "q": "Why should a course to a waypoint be offset rather than steered directly along the rhumb line?",
+      "a": "To avoid other vessels heading the opposite way along the same or a reciprocal track, and to reduce collision risk at the waypoint itself."
     },
     {
       "id": "09-036",
-      "q": "How does an autopilot behave if asked to navigate to a waypoint when the vessel has drifted off track?",
-      "a": "It turns onto a heading that returns to the intended track as quickly as possible, which can mean a sharp turn, rather than matching COG or BTW."
+      "q": "What is a key limitation of leisure electronic charts compared with official charts?",
+      "a": "They are not official navigational charts and are not considered suitable as a primary means of navigation; official paper charts and publications should verify the information."
     },
     {
       "id": "09-037",
       "q": "What is the difference between a raster chart and a vector chart?",
-      "a": "A raster chart is a single-layer digital copy of a paper chart with no filterable detail; a vector chart stores charted features in selectable layers that can be turned on or off."
+      "a": "A raster chart is a single-layer digital copy of a paper chart with no detail filtering; a vector chart stores charted features in layers that can be selectively displayed."
     },
     {
       "id": "09-038",
-      "q": "How does zooming in differ between raster and vector charts?",
-      "a": "A raster chart image is simply magnified and can become pixelated, though a larger-scale chart may load if available; a vector chart stays clear and reveals additional detail layers as you zoom in."
+      "q": "What happens when you zoom in on a raster chart compared to a vector chart?",
+      "a": "A raster chart image becomes pixelated as it is simply magnified (though it may switch to an available larger-scale chart); a vector chart redraws and remains clear."
     },
     {
       "id": "09-039",
-      "q": "Are leisure electronic charts considered official navigational charts?",
-      "a": "No, they are not suitable as a primary navigation source and should be verified against official paper charts and publications."
+      "q": "Why is it important to zoom in fully when checking a vector chart for hazards?",
+      "a": "A zoomed-out vector chart may not display all charted objects or hazards, which can appear only at a closer zoom level."
     },
     {
       "id": "09-040",
-      "q": "What common mistake should be avoided when plotting position using a chart plotter cursor?",
-      "a": "Using the cursor's latitude and longitude instead of the vessel's actual position."
+      "q": "What does the 2017 grounding of a Volvo Ocean Race yacht illustrate about vector charts?",
+      "a": "A reef was not shown on the zoomed-out chart view being used, showing the need for caution and zooming in sufficiently to reveal all hazards on vector charts."
     },
     {
       "id": "09-041",
-      "q": "What is a key limitation of the chart plotter's GoTo function?",
-      "a": "It displays the shortest direct route (rhumb line) to the waypoint without accounting for obstructions or hazards in between."
+      "q": "Why should chart plotter unit settings (distance, speed, depth, bearings) match the paper chart in use?",
+      "a": "To avoid confusion and errors when using plotter-derived information alongside the paper chart."
     },
     {
       "id": "09-042",
-      "q": "What does the MOB function on a chart plotter do?",
-      "a": "It records the vessel's position at the moment of activation, marks it with an MOB icon, and displays range and bearing back to that position."
+      "q": "What mistake should be avoided when reading a chart plotter's cursor position?",
+      "a": "Do not mistake the cursor's latitude/longitude for the vessel's actual position."
     },
     {
       "id": "09-043",
-      "q": "What is radar primarily good and poor at when finding a target's position?",
-      "a": "It is accurate at finding range but relatively poor at finding precise bearing, due to the width of the radar beam."
+      "q": "Why is entering a waypoint by placing the cursor generally preferred over entering latitude/longitude manually?",
+      "a": "It avoids the input errors that are easy to make when typing in coordinates."
     },
     {
       "id": "09-044",
-      "q": "Describe the three radar display orientation modes.",
-      "a": "North-Up aligns the display with true north; Head-Up aligns it with the vessel's bow and moves as heading changes; Course-Up aligns and stabilises the display with an average course."
+      "q": "What does the GoTo function display, and what does it fail to account for?",
+      "a": "It displays the shortest route (rhumb line) to the active waypoint but does not take into account obstructions or hazards between the vessel and the waypoint."
     },
     {
       "id": "09-045",
-      "q": "What is an Electronic Bearing Line (EBL) used for?",
-      "a": "An adjustable line from the centre of the radar screen to a target, used to read off the bearing to that target."
+      "q": "What does a chart plotter's MOB (man overboard) function do?",
+      "a": "It records the position at the moment the button is pressed, marks it with an MOB icon, and displays range and bearing to that position."
     },
     {
       "id": "09-046",
-      "q": "In Course-Up radar mode, how do you convert an EBL relative bearing to a compass bearing?",
-      "a": "Add the relative bearing to the vessel's course (subtracting 360 degrees if the total exceeds 360)."
+      "q": "What is radar generally good and poor at when finding a target's position?",
+      "a": "It is accurate at finding range but poor at precise bearing, because the transmitted beam has a width of a few degrees."
     },
     {
       "id": "09-047",
-      "q": "What is a Variable Range Marker (VRM) used for?",
-      "a": "A radar ring of adjustable radius used to measure the distance from the vessel to a target."
+      "q": "What is an Electronic Bearing Line (EBL) used for?",
+      "a": "It is an adjustable line from the screen centre to a target, used to read off the bearing to that target."
     },
     {
       "id": "09-048",
-      "q": "How can VRM ranges from radar be used to fix position?",
-      "a": "By measuring ranges to known charted objects and drawing arcs of those radii from each object; the intersection of the arcs gives a position fix."
+      "q": "How do you convert an EBL relative bearing to a compass bearing in Course-Up mode?",
+      "a": "Add the relative bearing to the vessel's course (subtracting 360 if the total exceeds 360) to get the compass bearing."
     },
     {
       "id": "09-049",
-      "q": "What does AIS stand for?",
-      "a": "Automatic Identification System."
+      "q": "What is a Variable Range Marker (VRM) used for?",
+      "a": "To measure the distance from the vessel to a target by expanding a circle until its edge touches the target."
     },
     {
       "id": "09-050",
-      "q": "Which vessels are required to carry AIS?",
-      "a": "Ships of 300 gross tonnage and upwards on international voyages, ships of 500 gross tonnage and upwards not on international voyages, and all passenger ships regardless of size."
+      "q": "What does AIS stand for and what is it primarily used for?",
+      "a": "Automatic Identification System, used for vessel identification and collision avoidance, though it does not assist with navigation or pilotage."
     },
     {
       "id": "09-051",
-      "q": "What is the difference between AIS Class A and Class B transceivers?",
-      "a": "Class A (mandatory vessels) transmits more information, more frequently, at higher power with a range up to about 50 miles; Class B is weaker with a range up to about 10 miles."
+      "q": "Which vessels are required to carry AIS?",
+      "a": "Ships of 300 gross tonnage and upwards on international voyages, ships of 500 gross tonnage and upwards not on international voyages, and passenger ships of any size."
     },
     {
       "id": "09-052",
-      "q": "What do CPA and TCPA stand for?",
-      "a": "Closest Point of Approach and Time to Closest Point of Approach."
+      "q": "What is the difference between Class A and Class B AIS transceivers?",
+      "a": "Class A (mandatory vessels) transmits more information, more frequently, at higher power, with a range up to about 50 miles; Class B transmits less often at lower power with a range up to about 10 miles."
     },
     {
       "id": "09-053",
-      "q": "What colour is used to indicate an AIS target that is a collision risk?",
-      "a": "Red."
+      "q": "What does a Class B AIS receiver do, as opposed to a transceiver?",
+      "a": "It receives AIS data from other vessels but does not transmit its own vessel's position or information."
     },
     {
       "id": "09-054",
-      "q": "Why should AIS not be relied on entirely for collision avoidance?",
-      "a": "Not all vessels carry AIS, leisure craft are not required to fit it, data can be entered or transmitted incorrectly, and it can be switched off at the master's discretion."
+      "q": "What do CPA and TCPA stand for on an AIS display?",
+      "a": "Closest Point of Approach and Time to Closest Point of Approach."
     },
     {
       "id": "09-055",
-      "q": "Can AIS be used as a substitute for radar in poor visibility?",
-      "a": "No, AIS absolutely cannot replace radar since vessels without AIS transceivers will not appear, whereas radar will detect any solid target."
+      "q": "What does a red AIS target icon indicate?",
+      "a": "A possible collision risk (dangerous target)."
+    },
+    {
+      "id": "09-056",
+      "q": "Why should AIS not be over-relied upon for collision avoidance?",
+      "a": "Not all vessels carry it, leisure craft are not required to fit it, data can be entered incorrectly or be inaccurate, and it may be switched off at the master's discretion."
+    },
+    {
+      "id": "09-057",
+      "q": "Why can AIS not be relied upon as a substitute for radar in poor visibility?",
+      "a": "Vessels without an AIS transceiver will not appear on AIS, whereas radar will return an echo and track any reflective vessel regardless of AIS fit."
+    },
+    {
+      "id": "09-058",
+      "q": "Why does GPS/chart plotter information demand caution despite its apparent accuracy?",
+      "a": "It can create over-reliance; it does not predict future position, account for tidal streams, or indicate proximity to hazards, so it should be an aid to navigation, not the sole method."
+    },
+    {
+      "id": "09-059",
+      "q": "What traditional practice should always back up electronic navigation equipment?",
+      "a": "Keeping a paper chart plot and a written logbook record of position, course, and log reading, plus using visual lookout and pilotage techniques such as transits."
     }
   ]
 }

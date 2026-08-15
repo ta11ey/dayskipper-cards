@@ -1,0 +1,356 @@
+{
+  "nn": "15",
+  "title": "The Collision Regulations",
+  "cards": [
+    {
+      "id": "15-001",
+      "q": "What are the International Regulations for Preventing Collisions at Sea commonly known as?",
+      "a": "ColRegs (also called the Rules of the Road)"
+    },
+    {
+      "id": "15-002",
+      "q": "Does the phrase \"right of way\" appear in the ColRegs?",
+      "a": "No; the rules instead define a give-way vessel and a stand-on vessel"
+    },
+    {
+      "id": "15-003",
+      "q": "When does a vessel under sail count as a \"sailing vessel\" under the rules?",
+      "a": "Only when her engine, if fitted, is not being used to propel her"
+    },
+    {
+      "id": "15-004",
+      "q": "When is a fishing boat classed as \"a vessel engaged in fishing\" under the rules?",
+      "a": "Only when she is actually using nets, lines, or trawls that restrict her ability to manoeuvre"
+    },
+    {
+      "id": "15-005",
+      "q": "What must every vessel maintain at all times under Rule 5?",
+      "a": "A proper lookout by sight and hearing and by all available means, to fully appraise the situation and the risk of collision"
+    },
+    {
+      "id": "15-006",
+      "q": "What should you assume about risk of collision if there is any doubt?",
+      "a": "That a risk of collision exists"
+    },
+    {
+      "id": "15-007",
+      "q": "What must every vessel do under Rule 6 (Safe Speed)?",
+      "a": "Proceed at a safe speed so she can take proper and effective action to avoid collision and be stopped within a distance appropriate to the circumstances"
+    },
+    {
+      "id": "15-008",
+      "q": "Under Rule 7, how can you tell if a risk of collision exists with an approaching vessel?",
+      "a": "If her compass bearing does not appreciably change as the vessels converge"
+    },
+    {
+      "id": "15-009",
+      "q": "By how much should you alter course when taking avoiding action, so it is obvious to the other vessel?",
+      "a": "At least 30 degrees, or by showing a different aspect"
+    },
+    {
+      "id": "15-010",
+      "q": "In a narrow channel, to which side should a vessel keep?",
+      "a": "As near to the outer limit of the channel on her own starboard side as is safe and practicable"
+    },
+    {
+      "id": "15-011",
+      "q": "Which vessels must not impede a vessel that can only navigate safely within a narrow channel?",
+      "a": "A vessel under 20m in length, a sailing vessel, and a vessel engaged in fishing"
+    },
+    {
+      "id": "15-012",
+      "q": "If obliged to cross a TSS, how should a vessel cross it?",
+      "a": "With her heading as close to perpendicular to the traffic lanes as practicable, even if swept sideways by the tide"
+    },
+    {
+      "id": "15-013",
+      "q": "When two power-driven vessels meet head-on (or nearly so) with risk of collision, what must each do?",
+      "a": "Each shall alter course to starboard, so they pass port side to port side"
+    },
+    {
+      "id": "15-014",
+      "q": "In a crossing situation between two power-driven vessels, which vessel must give way?",
+      "a": "The vessel that has the other vessel on her own starboard side; she must avoid crossing ahead of her"
+    },
+    {
+      "id": "15-015",
+      "q": "What memory aid links a crossing vessel's visible sidelight colour to give-way/stand-on status?",
+      "a": "Seeing the other vessel's red sidelight means you give way (\"red = stop\"); seeing green means you are stand-on (\"green = go\")"
+    },
+    {
+      "id": "15-016",
+      "q": "In an overtaking situation, which vessel must keep clear, and on which side may she pass?",
+      "a": "The overtaking vessel must keep well clear of the vessel being overtaken; in open water she may pass on either side"
+    },
+    {
+      "id": "15-017",
+      "q": "Which vessels must a power-driven vessel keep clear of?",
+      "a": "Sailing vessels, vessels engaged in fishing, vessels not under command, and vessels restricted in ability to manoeuvre or constrained by draught"
+    },
+    {
+      "id": "15-018",
+      "q": "When two sailing vessels on opposite tacks meet, which gives way?",
+      "a": "The vessel on the port tack gives way to the vessel on the starboard tack"
+    },
+    {
+      "id": "15-019",
+      "q": "How do you determine which tack a sailing vessel is on?",
+      "a": "Port tack: wind on the port side and the main boom out to starboard. Starboard tack: wind on the starboard side and the main boom out to port"
+    },
+    {
+      "id": "15-020",
+      "q": "When two sailing vessels on the same tack meet, which gives way?",
+      "a": "The vessel that is closest to windward gives way to the vessel to leeward"
+    },
+    {
+      "id": "15-021",
+      "q": "Which vessels must a sailing vessel keep clear of?",
+      "a": "Vessels engaged in fishing, vessels not under command, and vessels restricted in ability to manoeuvre or constrained by draught"
+    },
+    {
+      "id": "15-022",
+      "q": "What colours are sidelights and over what arc do they show?",
+      "a": "Red on port, green on starboard, from directly ahead to 112.5 degrees on their respective side"
+    },
+    {
+      "id": "15-023",
+      "q": "Over what arc does a sternlight show?",
+      "a": "From 22.5 degrees abaft the beam on one side, around the stern, to 22.5 degrees abaft the beam on the other side"
+    },
+    {
+      "id": "15-024",
+      "q": "What colour is a masthead (steaming) light, what arc does it cover, and where is it positioned relative to the sidelights?",
+      "a": "White; it covers the combined arc of both sidelights; it is positioned higher than the sidelights"
+    },
+    {
+      "id": "15-025",
+      "q": "What colours can all-round lights be, and over what arc do they show?",
+      "a": "White, red, or green, showing through 360 degrees"
+    },
+    {
+      "id": "15-026",
+      "q": "What light combination may a power-driven vessel under 12m in length use?",
+      "a": "She may combine her masthead light and sternlight into one all-round white light"
+    },
+    {
+      "id": "15-027",
+      "q": "What light combination may any vessel under 20m in length use for her sidelights?",
+      "a": "She may combine them into one bicolour light on the bow"
+    },
+    {
+      "id": "15-028",
+      "q": "How many masthead lights does a power-driven vessel under 50m show?",
+      "a": "One"
+    },
+    {
+      "id": "15-029",
+      "q": "How many masthead lights does a power-driven vessel over 50m show, and how are they arranged?",
+      "a": "Two, with the aft light higher than the forward light"
+    },
+    {
+      "id": "15-030",
+      "q": "You see a vessel showing red and green sidelights, one white masthead light positioned above them, and a white sternlight. What type and size of vessel is this?",
+      "a": "A power-driven vessel under 50m in length"
+    },
+    {
+      "id": "15-031",
+      "q": "What light(s) may a vessel under 7m making less than 7 knots show?",
+      "a": "One all-round white light"
+    },
+    {
+      "id": "15-032",
+      "q": "Why does a sailing vessel not show a masthead (steaming) light?",
+      "a": "Because she is not being propelled by an engine, so she is not \"steaming\""
+    },
+    {
+      "id": "15-033",
+      "q": "What lighting options does a sailing vessel under 20m have?",
+      "a": "A bicolour light on the bow plus a sternlight, or a masthead tricolour light combining sidelights and sternlight"
+    },
+    {
+      "id": "15-034",
+      "q": "You see a single masthead tricolour light and no other navigation lights. What kind of vessel is this?",
+      "a": "A sailing vessel under 20m, not using her engine"
+    },
+    {
+      "id": "15-035",
+      "q": "What day shape signals a sailing vessel that is motor sailing (using her engine)?",
+      "a": "A black cone, apex down, hoisted forward where it can best be seen"
+    },
+    {
+      "id": "15-036",
+      "q": "What lights does a motor-sailing vessel show at night?",
+      "a": "The same as a power-driven vessel \u2014 sidelights and a masthead steaming light positioned above the sidelights"
+    },
+    {
+      "id": "15-037",
+      "q": "What day shape signals a vessel engaged in fishing?",
+      "a": "Two black cones, apexes together, hoisted forward"
+    },
+    {
+      "id": "15-038",
+      "q": "What night lights does a vessel engaged in trawling show?",
+      "a": "Two all-round lights, green over white, plus sidelights and a sternlight if making way"
+    },
+    {
+      "id": "15-039",
+      "q": "What night lights does a vessel engaged in fishing other than trawling show?",
+      "a": "Two all-round lights, red over white, plus sidelights and a sternlight if making way; she is not required to show a masthead light"
+    },
+    {
+      "id": "15-040",
+      "q": "What day shape signals a vessel constrained by her draught?",
+      "a": "A black cylinder"
+    },
+    {
+      "id": "15-041",
+      "q": "What night lights does a vessel constrained by draught show?",
+      "a": "Three all-round red lights in a vertical line, in addition to her normal masthead, side, and stern lights"
+    },
+    {
+      "id": "15-042",
+      "q": "What day shape signals a vessel restricted in her ability to manoeuvre?",
+      "a": "A ball, a diamond, and a ball, in a vertical line"
+    },
+    {
+      "id": "15-043",
+      "q": "What night lights does a vessel restricted in ability to manoeuvre show?",
+      "a": "Three all-round lights in a vertical line: red, white, red (top to bottom)"
+    },
+    {
+      "id": "15-044",
+      "q": "What day shape signals a vessel not under command?",
+      "a": "Two black balls, one above the other"
+    },
+    {
+      "id": "15-045",
+      "q": "What night lights does a vessel not under command show?",
+      "a": "Two all-round red lights, one above the other, plus sidelights and a sternlight if making way"
+    },
+    {
+      "id": "15-046",
+      "q": "You see two all-round red lights vertically, with no masthead light, on a vessel making way. What is her status?",
+      "a": "Not under command"
+    },
+    {
+      "id": "15-047",
+      "q": "What day shape(s) does a vessel engaged in towing show?",
+      "a": "A diamond shape; a second diamond is shown if the length of tow exceeds 200 metres"
+    },
+    {
+      "id": "15-048",
+      "q": "What night lights does a towing vessel show?",
+      "a": "Two masthead lights in a vertical line (three if the tow exceeds 200m), plus sidelights, a sternlight, and a yellow towing light above the sternlight"
+    },
+    {
+      "id": "15-049",
+      "q": "What lights does a vessel being towed show at night?",
+      "a": "Sidelights and a sternlight only"
+    },
+    {
+      "id": "15-050",
+      "q": "What day shape signals a vessel at anchor?",
+      "a": "One black ball, forward"
+    },
+    {
+      "id": "15-051",
+      "q": "What night light does a vessel under 50m at anchor show?",
+      "a": "One all-round white light, visible all round"
+    },
+    {
+      "id": "15-052",
+      "q": "What night lights does a vessel over 50m at anchor show?",
+      "a": "An all-round white light forward and another aft, with the forward light higher than the aft, plus deck lights if she is over 100m in length"
+    },
+    {
+      "id": "15-053",
+      "q": "What day shape signals a vessel aground?",
+      "a": "Three black balls in a vertical line"
+    },
+    {
+      "id": "15-054",
+      "q": "What night lights does a vessel aground show?",
+      "a": "Her anchor light(s) plus two all-round red lights, one above the other"
+    },
+    {
+      "id": "15-055",
+      "q": "What flag do pilot vessels fly?",
+      "a": "A red and white \"H\" flag"
+    },
+    {
+      "id": "15-056",
+      "q": "What lights does a pilot vessel on duty show at night in place of a masthead light?",
+      "a": "An all-round white light over an all-round red light; she does not show lights indicating her length"
+    },
+    {
+      "id": "15-057",
+      "q": "How long is a short blast on a vessel's whistle?",
+      "a": "About one second"
+    },
+    {
+      "id": "15-058",
+      "q": "How long is a prolonged blast on a vessel's whistle?",
+      "a": "Between four and six seconds"
+    },
+    {
+      "id": "15-059",
+      "q": "What does one short blast mean, given in sight of another vessel?",
+      "a": "I am altering my course to starboard"
+    },
+    {
+      "id": "15-060",
+      "q": "What does two short blasts mean, given in sight of another vessel?",
+      "a": "I am altering my course to port"
+    },
+    {
+      "id": "15-061",
+      "q": "What does three short blasts mean?",
+      "a": "I am operating astern propulsion"
+    },
+    {
+      "id": "15-062",
+      "q": "What does five or more short, rapid blasts mean?",
+      "a": "I do not understand your intentions/actions (a doubt or danger signal)"
+    },
+    {
+      "id": "15-063",
+      "q": "What sound signal does a power-driven vessel making way sound in restricted visibility?",
+      "a": "One prolonged blast, every two minutes"
+    },
+    {
+      "id": "15-064",
+      "q": "What sound signal does a sailing vessel sound in restricted visibility?",
+      "a": "One prolonged blast followed by two short blasts, every two minutes"
+    },
+    {
+      "id": "15-065",
+      "q": "What does \"one prolonged blast followed by two short blasts\" represent, and what does it mean?",
+      "a": "The Morse letter D (\"Delta\"), meaning I am manoeuvring with difficulty"
+    },
+    {
+      "id": "15-066",
+      "q": "Besides sailing vessels, which other vessel types sound the \"manoeuvring with difficulty\" signal in restricted visibility?",
+      "a": "Vessels engaged in fishing, constrained by draught, restricted in ability to manoeuvre, not under command, and vessels towing"
+    },
+    {
+      "id": "15-067",
+      "q": "What sound signal does a vessel being towed (or the last vessel of a tow, if manned) make in restricted visibility?",
+      "a": "One prolonged blast followed by three short blasts, at intervals of not more than two minutes"
+    },
+    {
+      "id": "15-068",
+      "q": "What sound signal does a pilot vessel make in restricted visibility?",
+      "a": "Four short blasts"
+    },
+    {
+      "id": "15-069",
+      "q": "What sound signal must a vessel at anchor make in restricted visibility?",
+      "a": "Ring a bell rapidly for about five seconds, at least once every minute"
+    },
+    {
+      "id": "15-070",
+      "q": "In restricted visibility, what must a vessel do if she hears another vessel's fog signal apparently forward of her beam?",
+      "a": "Reduce speed to the minimum at which she can be kept on course, take all way off if necessary, and navigate with extreme caution until the danger of collision is over"
+    }
+  ]
+}

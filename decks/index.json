@@ -2,47 +2,47 @@
  {
   "nn": "01",
   "title": "Nautical Terms & Basic Seamanship",
-  "count": 55
+  "count": 60
  },
  {
   "nn": "02",
   "title": "Chart Familiarisation",
-  "count": 55
+  "count": 60
  },
  {
   "nn": "03",
   "title": "Tidal Heights",
-  "count": 55
+  "count": 60
  },
  {
   "nn": "04",
   "title": "Secondary Ports",
-  "count": 35
+  "count": 38
  },
  {
   "nn": "05",
   "title": "Tidal Streams",
-  "count": 55
+  "count": 56
  },
  {
   "nn": "06",
   "title": "The Compass & Position Fixing",
-  "count": 45
+  "count": 53
  },
  {
   "nn": "07",
   "title": "Dead Reckoning & Estimated Position",
-  "count": 35
+  "count": 36
  },
  {
   "nn": "08",
   "title": "Course to Steer",
-  "count": 45
+  "count": 50
  },
  {
   "nn": "09",
   "title": "Electronic Navigation",
-  "count": 55
+  "count": 59
  },
  {
   "nn": "10",
@@ -53,5 +53,25 @@
   "nn": "11",
   "title": "Pilotage",
   "count": 45
+ },
+ {
+  "nn": "12",
+  "title": "Passage Planning",
+  "count": 50
+ },
+ {
+  "nn": "13",
+  "title": "Safety & the Environment",
+  "count": 65
+ },
+ {
+  "nn": "14",
+  "title": "Meteorology",
+  "count": 60
+ },
+ {
+  "nn": "15",
+  "title": "The Collision Regulations",
+  "count": 70
  }
 ]

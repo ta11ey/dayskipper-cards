@@ -2,280 +2,61 @@
   "nn": "05",
   "title": "Tidal Streams",
   "cards": [
-    {
-      "id": "05-001",
-      "q": "What is a tidal stream?",
-      "a": "The horizontal flow of water created as the tide rises and falls through the tidal cycle."
-    },
-    {
-      "id": "05-002",
-      "q": "Are tidal streams stronger at spring tides or neap tides, and why?",
-      "a": "Stronger at springs; the greater tidal range means much more water is moving, so streams are weaker at neaps."
-    },
-    {
-      "id": "05-003",
-      "q": "What is the 'set' of a tidal stream and in what units is it given?",
-      "a": "The direction of the tidal stream, measured in degrees true."
-    },
-    {
-      "id": "05-004",
-      "q": "What is the 'drift' of a tidal stream and in what units is it given?",
-      "a": "The rate of flow of the tidal stream, measured in knots (nautical miles per hour)."
-    },
-    {
-      "id": "05-005",
-      "q": "What alternative names are used for the set and drift of a tidal stream?",
-      "a": "Direction (set) and rate (drift)."
-    },
-    {
-      "id": "05-006",
-      "q": "What is the flood tide, and what other terms describe it?",
-      "a": "The incoming tide; also called the 'making' tide."
-    },
-    {
-      "id": "05-007",
-      "q": "What is the ebb tide, and what other terms describe it?",
-      "a": "The outgoing tide; colloquially the tide is 'away'."
-    },
-    {
-      "id": "05-008",
-      "q": "What is meant by the 'turn of the tide'?",
-      "a": "The change in direction from a flood (incoming) tide to an ebb (outgoing) tide, or vice versa."
-    },
-    {
-      "id": "05-009",
-      "q": "In a river or channel, where does the tide turn first: inshore or mid-channel?",
-      "a": "Inshore, close to the shore, before it turns in mid-channel."
-    },
-    {
-      "id": "05-010",
-      "q": "If you are sailing with a tide that is about to turn against you in a channel, where should you position the boat?",
-      "a": "Keep to the middle of the channel until the tide turns, then head inshore."
-    },
-    {
-      "id": "05-011",
-      "q": "If you are sailing against a tide that is about to turn in your favour, where will you get the first of the favourable tide?",
-      "a": "Inshore, because the tide turns inshore before mid-channel."
-    },
-    {
-      "id": "05-012",
-      "q": "A boat sails at 6 knots for 2 hours with a 2 knot tidal stream in its favour. How far does it travel over the ground?",
-      "a": "16 miles (8 knots over the ground for 2 hours)."
-    },
-    {
-      "id": "05-013",
-      "q": "A boat sails at 6 knots for 2 hours against a 2 knot tidal stream. How far does it travel over the ground?",
-      "a": "8 miles (4 knots over the ground for 2 hours)."
-    },
-    {
-      "id": "05-014",
-      "q": "What is a tidal gate?",
-      "a": "A period during which a passage can only be made with the tidal stream in the right direction, i.e. the window when the passage is possible."
-    },
-    {
-      "id": "05-015",
-      "q": "What are the two main published sources of predicted tidal stream rate and direction?",
-      "a": "Tidal diamonds on charts (with their data tables) and tidal stream atlases."
-    },
-    {
-      "id": "05-016",
-      "q": "Why is a tidal stream atlas particularly useful for passage planning?",
-      "a": "It gives a pictorial overview of the streams over a large area, making it easy to visualise the tide's progression hour by hour."
-    },
-    {
-      "id": "05-017",
-      "q": "How is a 'tidal hour' defined?",
-      "a": "A 60-minute period running from 30 minutes before to 30 minutes after the stated hour; e.g. the HW hour runs from HW-30 minutes to HW+30 minutes."
-    },
-    {
-      "id": "05-018",
-      "q": "If high water is at 0639, what period does the HW+2 tidal stream data cover?",
-      "a": "0809 to 0909 (each tidal hour runs from 30 minutes before to 30 minutes after the whole hour)."
-    },
-    {
-      "id": "05-019",
-      "q": "What is a tidal ladder used for?",
-      "a": "A written diagram of HW, +1, +2 etc. with their clock times and half-hour boundaries, used to work out which tidal hour a given time period falls in."
-    },
-    {
-      "id": "05-020",
-      "q": "How many diagrams (pages) does a tidal stream atlas usually contain, and what do they cover?",
-      "a": "Thirteen: the high water hour plus the six hours before and six hours after high water."
-    },
-    {
-      "id": "05-021",
-      "q": "Where can tidal stream atlases be found?",
-      "a": "In almanacs, as stand-alone publications (notably Admiralty Tidal Stream Atlases for specific areas), from local publishers, and on chart plotters, navigation software and smartphone apps."
-    },
-    {
-      "id": "05-022",
-      "q": "On a tidal stream atlas arrow, what does the comma or dot indicate?",
-      "a": "The position at which the tidal stream reading applies."
-    },
-    {
-      "id": "05-023",
-      "q": "On a tidal stream atlas, what do bigger, bolder arrows indicate?",
-      "a": "Stronger tidal streams."
-    },
-    {
-      "id": "05-024",
-      "q": "In the pair of numbers on a tidal stream atlas arrow, which figure comes first and which second?",
-      "a": "The mean neap rate comes first and the mean spring rate second; the larger number is always the spring rate."
-    },
-    {
-      "id": "05-025",
-      "q": "How should the figures '07,13' on a tidal stream atlas arrow be read?",
-      "a": "The decimal point is omitted: 0.7 knots at mean neaps and 1.3 knots at mean springs."
-    },
-    {
-      "id": "05-026",
-      "q": "How do you accurately measure the set of a tidal stream from a tidal stream atlas?",
-      "a": "Line up the edge of your plotter with the tidal arrow, as when taking a bearing, and read off the direction in degrees true."
-    },
-    {
-      "id": "05-027",
-      "q": "Which port is the reference port for ALL tidal stream calculations in the RYA training world?",
-      "a": "Victoria; every tidal stream calculation is based on the time of high water Victoria on the day in question, wherever you are."
-    },
-    {
-      "id": "05-028",
-      "q": "How does the choice of reference port for tidal streams differ from tidal height calculations?",
-      "a": "Tidal streams always use one fixed reference port (Victoria in the RYA training world), whereas tidal heights use a standard port that changes with your location."
-    },
-    {
-      "id": "05-029",
-      "q": "Which port is most often used as the reference port for tidal stream atlases in the UK?",
-      "a": "Dover, although others are also used."
-    },
-    {
-      "id": "05-030",
-      "q": "Why can a single reference port be used for tidal streams across a whole region?",
-      "a": "Because the difference between the times of high water at the various ports is more or less constant."
-    },
-    {
-      "id": "05-031",
-      "q": "What is a tidal diamond and how does it appear on a chart?",
-      "a": "A magenta letter inside a diamond shape printed on the chart, referring to a table of tidal stream data for that spot."
-    },
-    {
-      "id": "05-032",
-      "q": "Which tidal diamond should you use for a given position?",
-      "a": "The tidal diamond closest to the position you are interested in."
-    },
-    {
-      "id": "05-033",
-      "q": "How many rows does each tidal diamond column contain, and what do they represent?",
-      "a": "Thirteen rows: six hours before high water, high water itself (the middle row), and six hours after high water."
-    },
-    {
-      "id": "05-034",
-      "q": "In a tidal diamond table, what does each row give for its tidal hour?",
-      "a": "The set in degrees true plus two rates: the mean spring rate and the mean neap rate in knots."
-    },
-    {
-      "id": "05-035",
-      "q": "In what order are the spring and neap rates shown in a tidal diamond table compared with a tidal stream atlas?",
-      "a": "The diamond table gives springs then neaps; the atlas gives neaps then springs. The lower figure is always the neap rate."
-    },
-    {
-      "id": "05-036",
-      "q": "Where is the geographical position of a tidal diamond recorded?",
-      "a": "Its latitude and longitude are listed in the tidal diamond table on the chart."
-    },
-    {
-      "id": "05-037",
-      "q": "For the same place and hour, should a tidal diamond and the tidal stream atlas agree?",
-      "a": "Yes; they present the same predicted set and rate in different formats."
-    },
-    {
-      "id": "05-038",
-      "q": "The spring and neap rates in atlases and diamond tables are based on what kind of tides?",
-      "a": "Average (mean) spring and mean neap tides; the actual range rarely matches either exactly."
-    },
-    {
-      "id": "05-039",
-      "q": "At Day Skipper level, how do you choose a tidal stream rate when the day's range lies between mean springs and mean neaps?",
-      "a": "Use the spring or neap figure, whichever the range is closer to; if the range is roughly halfway between, split the difference between the two rates."
-    },
-    {
-      "id": "05-040",
-      "q": "How do you calculate the tidal range for a given day?",
-      "a": "Subtract the low water height from the high water height for the time you are interested in."
-    },
-    {
-      "id": "05-041",
-      "q": "What is the quickest way to find the mean spring and mean neap ranges for a port?",
-      "a": "Look at the port's tidal curve, where both mean ranges are stated."
-    },
-    {
-      "id": "05-042",
-      "q": "If the spring rate is 4.7 knots and the neap rate is 2.4 knots, what rate do you use on a mid-range day?",
-      "a": "Roughly halfway between the two, approximately 3.6 knots."
-    },
-    {
-      "id": "05-043",
-      "q": "Does the predicted set (direction) of a tidal stream change between springs, neaps and mid-range?",
-      "a": "No; only the rate changes with the range, the direction remains the same."
-    },
-    {
-      "id": "05-044",
-      "q": "How do you correct tide table times for daylight saving time?",
-      "a": "Add one hour to times falling in the non-shaded areas of the tide tables (the equivalent of British Summer Time in the UK)."
-    },
-    {
-      "id": "05-045",
-      "q": "If a tidal stream reverses direction between two consecutive tidal hours (e.g. HW+2 and HW+3), when does the change occur?",
-      "a": "Approximately midway between the two, i.e. at about HW+2.5; this is when slack water occurs."
-    },
-    {
-      "id": "05-046",
-      "q": "What is slack water?",
-      "a": "The time when there is next to no tidal stream running."
-    },
-    {
-      "id": "05-047",
-      "q": "Does the turn of the tidal stream always coincide with local high and low water?",
-      "a": "No; for example off Portland Bill the stream turns from west-going ebb to east-going flood between 4 and 1 hours before local HW, with slack water at about HW-3."
-    },
-    {
-      "id": "05-048",
-      "q": "Where do tidal streams typically run very fast?",
-      "a": "Off headlands, in narrow channels, and wherever there is a sudden change in depth or an irregular seabed."
-    },
-    {
-      "id": "05-049",
-      "q": "What is a tidal race?",
-      "a": "An area where the tidal stream behaves like a whitewater river, running very fast and producing rough, potentially dangerous conditions for small craft."
-    },
-    {
-      "id": "05-050",
-      "q": "What are the two usual options for passing a headland with a tidal race?",
-      "a": "Pass very close inshore, where there may be calmer water at certain states of the tide, or pass at least five miles offshore, normally outside the danger area."
-    },
-    {
-      "id": "05-051",
-      "q": "What are overfalls and where do they form?",
-      "a": "Short, steep, often breaking waves formed where the tide flows over a shallow patch on the seabed, often within a tidal race; they can be extremely dangerous to small craft."
-    },
-    {
-      "id": "05-052",
-      "q": "On which side of an underwater obstruction is the rough water of overfalls normally found?",
-      "a": "On the down-tide side of the obstruction."
-    },
-    {
-      "id": "05-053",
-      "q": "What effect does wind against tide have on sea state?",
-      "a": "The waves become steeper and break, making the sea rougher; when wind and tide are together the waves flatten and lengthen and conditions are calmer."
-    },
-    {
-      "id": "05-054",
-      "q": "When should wind-against-tide conditions definitely be avoided?",
-      "a": "In a tidal race, in a narrow harbour entrance with overfalls, and generally on any passage in an area of known strong tidal streams."
-    },
-    {
-      "id": "05-055",
-      "q": "How accurate are published tidal stream predictions?",
-      "a": "They are only averages and may vary considerably; weather is one cause, e.g. strong winds may hold the tide back and the rate may then exceed the prediction when the wind abates."
-    }
+    {"id": "05-001", "q": "What is a tidal stream?", "a": "The horizontal flow of water created as the tide rises and falls through the tidal cycle."},
+    {"id": "05-002", "q": "Are tidal streams stronger at spring tides or neap tides, and why?", "a": "Stronger at springs; the greater tidal range means much more water is moving, so streams are weaker at neaps."},
+    {"id": "05-003", "q": "What is the 'set' of a tidal stream and in what units is it given?", "a": "The direction the tidal stream is flowing towards, measured in degrees true."},
+    {"id": "05-004", "q": "What is the 'drift' of a tidal stream and in what units is it given?", "a": "The rate of flow of the tidal stream, measured in knots (nautical miles per hour)."},
+    {"id": "05-005", "q": "What alternative names are used for set and drift?", "a": "Direction (set) and rate (drift)."},
+    {"id": "05-006", "q": "What is the flood tide, and what other terms describe it?", "a": "The incoming tide; also called 'making'."},
+    {"id": "05-007", "q": "What is the ebb tide, and what other terms describe it?", "a": "The outgoing tide; colloquially the tide is 'away'."},
+    {"id": "05-008", "q": "What is meant by the 'turn of the tide'?", "a": "The change from a flood (incoming) tide to an ebb (outgoing) tide, or vice versa."},
+    {"id": "05-009", "q": "In a river or channel, where does the tide turn first: inshore or mid-channel?", "a": "Inshore, close to the shore, before it turns in mid-channel."},
+    {"id": "05-010", "q": "If navigating with a tidal stream that is about to turn against you in a channel, what should you do?", "a": "Keep to the middle of the channel until the tide turns, before heading inshore."},
+    {"id": "05-011", "q": "If navigating against a tidal stream that is about to turn in your favour in a channel, where will you get the benefit first?", "a": "Inshore, close to the shore."},
+    {"id": "05-012", "q": "What are the two main sources of predicted tidal stream data?", "a": "Tidal diamonds on charts, with corresponding data tables, and tidal stream atlases."},
+    {"id": "05-013", "q": "What colour are tidal diamonds printed on a chart?", "a": "Magenta."},
+    {"id": "05-014", "q": "What is a tidal stream atlas best suited for, compared with tidal diamonds?", "a": "Passage planning, since it gives a pictorial overview of tidal stream direction and rate over a larger area and shows the progression of the tide."},
+    {"id": "05-015", "q": "What is the definition of the 'high water hour' in tidal stream data?", "a": "The 60-minute period from 30 minutes before high water to 30 minutes after high water."},
+    {"id": "05-016", "q": "What is a 'tidal ladder' used for?", "a": "A diagram listing high water time plus/minus each hour, used to identify which tidal hour period a required time falls into."},
+    {"id": "05-017", "q": "How many diagrams (pages) does a typical tidal stream atlas contain, and what period do they cover?", "a": "Thirteen diagrams, covering the high water hour plus the six hours before and six hours after high water."},
+    {"id": "05-018", "q": "On a tidal stream atlas page, what does the comma or dot next to an arrow indicate?", "a": "The position of the reading."},
+    {"id": "05-019", "q": "On a tidal stream atlas page, what does the arrow represent?", "a": "The direction of the tidal stream."},
+    {"id": "05-020", "q": "On a tidal stream atlas, what does a bigger, bolder arrow indicate?", "a": "A stronger tidal stream."},
+    {"id": "05-021", "q": "On a tidal stream atlas arrow, what do the two sets of numbers represent?", "a": "The first is the predicted rate in knots at an average neap tide; the second is the predicted rate at an average spring tide."},
+    {"id": "05-022", "q": "On a tidal stream atlas, how are decimal points shown in the rate figures?", "a": "The decimal point is omitted, so a figure such as 07 means 0.7 knots, not 7 knots."},
+    {"id": "05-023", "q": "On a tidal stream atlas, which of the two rate figures is always the larger?", "a": "The spring rate."},
+    {"id": "05-024", "q": "What is the reference port used for all tidal stream calculations in the RYA training world?", "a": "Victoria."},
+    {"id": "05-025", "q": "How does the tidal stream reference port differ from the standard port used for tidal height calculations?", "a": "The tidal stream reference port (e.g. Victoria) is the same regardless of location, whereas the standard port for tidal heights changes depending on where you are."},
+    {"id": "05-026", "q": "In the real world (UK), which port is most often used as the tidal stream reference port?", "a": "Dover, though other reference ports are also used."},
+    {"id": "05-027", "q": "How do you measure the set (direction) of a tidal stream from a tidal stream atlas?", "a": "Line up a plotter with the tidal arrow, as when taking a bearing, to read off the true direction."},
+    {"id": "05-028", "q": "Is the set given by a tidal stream atlas or tidal diamond table a true or magnetic bearing?", "a": "A true bearing (degrees true)."},
+    {"id": "05-029", "q": "What each row of a tidal diamond table represents?", "a": "Thirteen rows: six hours before high water, high water itself, and six hours after high water at the reference port."},
+    {"id": "05-030", "q": "In a tidal diamond table, which row corresponds to high water at the reference port?", "a": "The middle row, row zero."},
+    {"id": "05-031", "q": "In a tidal diamond table, in what order are the spring and neap rates normally given?", "a": "Springs, then neaps."},
+    {"id": "05-032", "q": "In a tidal stream atlas, in what order are the spring and neap rates normally given?", "a": "Neaps, then springs."},
+    {"id": "05-033", "q": "How can you tell which of two rate figures is the neap rate and which is the spring rate?", "a": "The lower number is always the neap rate; the higher number is always the spring rate."},
+    {"id": "05-034", "q": "Which range should you use to determine the tidal stream rate for a given day: mean spring, mean neap, or something else?", "a": "Compare the actual tidal range for the day to the mean spring and mean neap ranges: use the spring rate if the range is close to mean springs, the neap rate if close to mean neaps, or split the difference (mid-range) if it lies roughly halfway between."},
+    {"id": "05-035", "q": "How is tidal range calculated for a given high and low water?", "a": "Subtract the low water height from the high water height."},
+    {"id": "05-036", "q": "What is 'mid-range' in the context of tidal streams?", "a": "When the tidal range for the day falls approximately halfway between the mean spring and mean neap ranges, so the drift rate is taken as roughly halfway between the spring and neap rates."},
+    {"id": "05-037", "q": "How do you estimate the drift rate when the tidal range is mid-range?", "a": "Take the average of the spring and neap rates (add them and divide by two)."},
+    {"id": "05-038", "q": "How do you determine which tidal hour a given time falls into relative to high water?", "a": "Draw a tidal ladder from the high water time, adding (or subtracting) one hour per row, and find which hour bracket the required time falls within."},
+    {"id": "05-039", "q": "When calculating tidal stream times, what adjustment must be made if working in daylight saving time (e.g. British Summer Time)?", "a": "Add one hour to the tide table (UT) times shown in the non-shaded areas of the tables to convert to daylight saving time."},
+    {"id": "05-040", "q": "How can you estimate the time of slack water between two tidal hours with differing sets?", "a": "Take the midpoint time between the two tidal hours where the stream direction changes markedly (e.g. reverses)."},
+    {"id": "05-041", "q": "What is 'slack water'?", "a": "The period when there is next to no tidal stream running."},
+    {"id": "05-042", "q": "Does the turn of the tidal stream always coincide with local high or low water?", "a": "No; the turn of the stream does not necessarily correspond with the times of local high and low water."},
+    {"id": "05-043", "q": "What is a tidal gate?", "a": "A period during which it is only possible to make an intended passage because of the direction (or strength) of the tidal stream."},
+    {"id": "05-044", "q": "What effect does a headland typically have on a tidal stream?", "a": "It constricts the tidal flow, increasing its speed and producing rougher sea conditions, often creating a tidal race."},
+    {"id": "05-045", "q": "What is a tidal race?", "a": "An area where a fast tidal stream, often constricted by a headland or shallow patch, behaves like a whitewater river, creating unpleasant or dangerous conditions for small craft."},
+    {"id": "05-046", "q": "How can a headland often be passed safely to avoid the worst of a tidal race?", "a": "By passing very close inshore (where there may be calmer water at certain states of tide) or by passing at least five miles offshore."},
+    {"id": "05-047", "q": "What are overfalls?", "a": "Short, steep, often breaking waves that occur where a tidal stream flows over a shallow patch on the seabed, frequently within a tidal race."},
+    {"id": "05-048", "q": "Where is the rough water of overfalls normally found relative to the obstruction causing them?", "a": "On the down-tide side of the obstruction."},
+    {"id": "05-049", "q": "What chart symbol marks overfalls, tidal rips, and races?", "a": "A specific chart symbol used to denote overfalls, tidal rips and races (shown on charts wherever these hazards may be encountered)."},
+    {"id": "05-050", "q": "What condition creates the most hazardous sea state in a tidal race or overfalls?", "a": "When wind and tide are opposed (wind against tide)."},
+    {"id": "05-051", "q": "What happens to wave conditions when wind blows against the tide?", "a": "The waves become steeper and break, creating rougher, more dangerous conditions."},
+    {"id": "05-052", "q": "What happens to wave conditions when wind and tide are running together?", "a": "The sea is calmer; waves flatten and lengthen."},
+    {"id": "05-053", "q": "What should always be avoided when making a passage in an area of strong tidal streams?", "a": "Wind against tide conditions."},
+    {"id": "05-054", "q": "Why can strong winds affect the accuracy of predicted tidal stream data?", "a": "Strong winds may hold the tide back, so the rate may later exceed the predicted figure once the wind abates; predicted figures are only averages."},
+    {"id": "05-055", "q": "How can you visually assess actual tidal stream direction and rate while underway?", "a": "By observing the flow of water past a navigation buoy or fishing marker as you pass it."},
+    {"id": "05-056", "q": "In the exam, how must a tidal stream answer be expressed?", "a": "As a direction and a rate, e.g. 245°T at 1.5 knots."}
   ]
 }

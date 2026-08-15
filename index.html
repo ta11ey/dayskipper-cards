@@ -43,6 +43,13 @@ header button{background:none;border:none;color:var(--blue);font-size:15px;curso
 #miss{background:#3d1d20;color:var(--red)}
 #hit{background:#1c3524;color:var(--green)}
 #flipHint{text-align:center;color:var(--dim);font-size:13px;margin-top:14px}
+#mc{display:flex;flex-direction:column;gap:10px;margin-top:14px}
+#mc .mcopt{background:var(--panel);border:1px solid var(--border);color:var(--text);
+  font-size:15px;line-height:1.4;padding:13px 16px;border-radius:12px;cursor:pointer;text-align:left}
+#mc .mcopt.right{border-color:var(--green);background:#1c3524}
+#mc .mcopt.wrong{border-color:var(--red);background:#3d1d20}
+#card{min-height:0}
+body:not(.mc) #card{min-height:46vh}
 .pill{display:inline-block;background:var(--border);border-radius:10px;padding:2px 9px;font-size:12px;color:var(--dim)}
 .done{ text-align:center;padding:40px 20px}
 .done .big{font-size:44px;margin-bottom:12px}
@@ -68,7 +75,8 @@ footer{text-align:center;color:var(--dim);font-size:11px;padding:6px 0 10px}
 <div id="screen"></div>
 <footer id="foot"></footer>
 <script>
-const XKEY='dsc-x', PKEY=d=>'dsc-p-'+d;   // X = corrects to retire; P = per-deck progress
+const XKEY='dsc-x', MCKEY='dsc-mc', PKEY=d=>'dsc-p-'+d;   // X = corrects to retire; P = per-deck progress
+const getMC=()=>localStorage.getItem(MCKEY)==='1';
 let decks=[], deck=null, queue=[], cur=null, flipped=false;
 const $=id=>document.getElementById(id);
 const screenEl=$('screen');
@@ -79,7 +87,9 @@ const saveProg=(nn,p)=>localStorage.setItem(PKEY(nn),JSON.stringify(p));
 
 async function boot(){
   decks=await (await fetch('decks/index.json')).json();
-  const want=new URLSearchParams(location.search).get('deck');
+  const qs=new URLSearchParams(location.search);
+  if(qs.has('mc')) localStorage.setItem(MCKEY, qs.get('mc')==='1'?'1':'0');
+  const want=qs.get('deck');
   const d=want&&decks.find(x=>x.nn===want);
   d?openDeck(d):showDecks();
 }
@@ -125,22 +135,49 @@ function nextCard(){
   render();
 }
 
+function esc(s){const d=document.createElement('div');d.textContent=s;return d.innerHTML}
+
+function mcOptions(){
+  const others=deck.cards.filter(c=>c.id!==cur.id).map(c=>c.a);
+  for(let i=others.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[others[i],others[j]]=[others[j],others[i]]}
+  const opts=[cur.a,...others.slice(0,3)];
+  for(let i=opts.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[opts[i],opts[j]]=[opts[j],opts[i]]}
+  return opts;
+}
+
 function render(){
   const p=prog(deck.nn), X=getX(), left=queue.length+1;
   const streak=p[cur.id]||0;
-  screenEl.innerHTML=`
-    <div id="meta"><span>${left} to go</span><span class="pill">${streak}/${X} correct</span></div>
-    <div id="card" class="${flipped?'answer':''}">
-      <div class="side">${flipped?'Answer':'Question'}</div>
-      <div class="body">${flipped?cur.a:cur.q}</div>
-    </div>
-    ${flipped
-      ? `<div id="actions"><button id="miss">&#10007; Missed</button><button id="hit">&#10003; Got it</button></div>`
-      : `<div id="flipHint">tap card to reveal answer</div>`}`;
-  $('card').onclick=()=>{ if(!flipped){flipped=true;render()} };
-  if(flipped){
-    $('miss').onclick=()=>grade(false);
-    $('hit').onclick=()=>grade(true);
+  const meta=`<div id="meta"><span>${left} to go</span><span class="pill">${streak}/${X} correct</span></div>`;
+  document.body.classList.toggle('mc', getMC());
+  if(getMC()&&!flipped){
+    const opts=mcOptions();
+    screenEl.innerHTML=meta+`
+      <div id="card"><div class="side">Question</div><div class="body">${esc(cur.q)}</div></div>
+      <div id="mc">${opts.map(o=>`<button class="mcopt">${esc(o)}</button>`).join('')}</div>`;
+    document.querySelectorAll('.mcopt').forEach(b=>b.onclick=()=>{
+      const right=b.textContent===cur.a;
+      document.querySelectorAll('.mcopt').forEach(x=>{
+        x.disabled=true;
+        if(x.textContent===cur.a)x.classList.add('right');
+      });
+      if(!right)b.classList.add('wrong');
+      setTimeout(()=>grade(right), right?600:1600);
+    });
+  } else {
+    screenEl.innerHTML=meta+`
+      <div id="card" class="${flipped?'answer':''}">
+        <div class="side">${flipped?'Answer':'Question'}</div>
+        <div class="body">${esc(flipped?cur.a:cur.q)}</div>
+      </div>
+      ${flipped
+        ? `<div id="actions"><button id="miss">&#10007; Missed</button><button id="hit">&#10003; Got it</button></div>`
+        : `<div id="flipHint">tap card to reveal answer</div>`}`;
+    $('card').onclick=()=>{ if(!flipped){flipped=true;render()} };
+    if(flipped){
+      $('miss').onclick=()=>grade(false);
+      $('hit').onclick=()=>grade(true);
+    }
   }
   $('foot').textContent=deck.nn+' · '+deck.title;
 }
@@ -170,12 +207,20 @@ $('gear').onclick=()=>{
   $('title').textContent='Settings';
   screenEl.innerHTML=`<div id="settings">
     <h3>Correct answers to retire a card</h3>
-    <div class="opt">${[2,3,5].map(n=>`<button data-x="${n}" class="${n===X?'on':''}">${n}</button>`).join('')}</div>
+    <div class="opt" id="xopt">${[2,3,5].map(n=>`<button data-x="${n}" class="${n===X?'on':''}">${n}</button>`).join('')}</div>
+    <h3>Answer style</h3>
+    <div class="opt" id="mcopt">
+      <button data-mc="0" class="${getMC()?'':'on'}">Flip card (recall)</button>
+      <button data-mc="1" class="${getMC()?'on':''}">Multiple choice</button>
+    </div>
     <h3>Danger zone</h3>
     <button class="btn danger" id="wipe">Reset all progress</button>
   </div>`;
-  document.querySelectorAll('.opt button').forEach(b=>b.onclick=()=>{
+  document.querySelectorAll('#xopt button').forEach(b=>b.onclick=()=>{
     localStorage.setItem(XKEY,b.dataset.x);$('gear').onclick();
+  });
+  document.querySelectorAll('#mcopt button').forEach(b=>b.onclick=()=>{
+    localStorage.setItem(MCKEY,b.dataset.mc);$('gear').onclick();
   });
   $('wipe').onclick=()=>{
     if(confirm('Reset progress on every deck?')){
