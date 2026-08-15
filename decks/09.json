@@ -78,11 +78,6 @@
       "a": "Aerial damage or water ingress, electrical connection failure, flat batteries, receiver fault, or degraded satellite accuracy."
     },
     {
-      "id": "09-016",
-      "q": "Why might GPS service be denied to civilian users?",
-      "a": "Military or defence agencies occasionally conduct exercises that deny GPS service to civilians for short periods."
-    },
-    {
       "id": "09-017",
       "q": "What should you record in the ship's logbook at regular intervals when using electronic navigation?",
       "a": "Your GPS-derived position, course, and log reading, plotted on the chart, typically once per hour."
@@ -198,11 +193,6 @@
       "a": "A zoomed-out vector chart may not display all charted objects or hazards, which can appear only at a closer zoom level."
     },
     {
-      "id": "09-040",
-      "q": "What does the 2017 grounding of a Volvo Ocean Race yacht illustrate about vector charts?",
-      "a": "A reef was not shown on the zoomed-out chart view being used, showing the need for caution and zooming in sufficiently to reveal all hazards on vector charts."
-    },
-    {
       "id": "09-041",
       "q": "Why should chart plotter unit settings (distance, speed, depth, bearings) match the paper chart in use?",
       "a": "To avoid confusion and errors when using plotter-derived information alongside the paper chart."
@@ -296,6 +286,16 @@
       "id": "09-059",
       "q": "What traditional practice should always back up electronic navigation equipment?",
       "a": "Keeping a paper chart plot and a written logbook record of position, course, and log reading, plus using visual lookout and pilotage techniques such as transits."
+    },
+    {
+      "id": "09-060",
+      "q": "What caution should be exercised when using a chart plotter's auto-routeing function?",
+      "a": "It builds a route and waypoints from your entered safe depth, air draft and beam, flagging potential hazards such as shoal water, low clearances or nearby obstacles with a warning symbol, but it does not account for wind or tide; treat it only as a starting point and check and adjust every leg and waypoint, whether or not a warning is shown."
+    },
+    {
+      "id": "09-061",
+      "q": "On a chart plotter's navigation display, what do the heading arrow, course-over-ground arrow, route line and active-waypoint line typically look like?",
+      "a": "Heading (from a compass/heading sensor, or GPS-derived if none is fitted) is usually one coloured arrow; course over the ground is usually a different coloured arrow; the planned route between waypoints is a solid line in its own colour; the bearing/distance line to the currently active waypoint is shown as a dashed or dotted line, and the active waypoint itself is usually highlighted in a different colour from the other route waypoints."
     }
   ]
 }

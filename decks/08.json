@@ -14,7 +14,6 @@
     {"id": "08-010", "q": "What is the first line drawn when starting a course-to-steer plot?", "a": "A line from the starting fix towards and beyond the destination, marked with two arrows — the intended ground track."},
     {"id": "08-011", "q": "Why is the ground track line drawn beyond the destination waypoint rather than stopping at it?", "a": "Because the boat-speed arc may cross the ground track beyond or short of the destination, depending on boat speed and the tidal set and drift."},
     {"id": "08-012", "q": "From which point is the tidal vector plotted in a course-to-steer construction?", "a": "From the starting fix — the tide is added at the start of the plot."},
-    {"id": "08-013", "q": "What mnemonic reminds you that the tidal vector is added at the start in a course-to-steer plot?", "a": "CTS — the T and S stand for Tide at Start."},
     {"id": "08-014", "q": "How does the point at which the tide is added differ between an Estimated Position plot and a Course to Steer plot?", "a": "In an EP the tide is added at the end of the plot; in a CTS it is added at the start."},
     {"id": "08-015", "q": "How many arrows mark the ground track line on a course-to-steer plot?", "a": "Two arrows."},
     {"id": "08-016", "q": "How many arrows mark the tidal vector line on a course-to-steer plot?", "a": "Three arrows."},
@@ -51,6 +50,7 @@
     {"id": "08-047", "q": "Why are separate one-hour tidal vectors plotted end to end for a multi-hour course-to-steer construction, rather than one combined vector?", "a": "Because the tidal stream's rate and direction are rarely constant over several hours, so each hour must be plotted separately."},
     {"id": "08-048", "q": "On a practical, in-sight level, how can you counter the tide by eye when heading for a visible destination?", "a": "Adjust your steered course so the destination stays on a constant bearing, or, better, keep two objects in line as a transit."},
     {"id": "08-049", "q": "When countering tide by eye using a bearing, what should you do if the bearing to the destination is increasing?", "a": "Turn to starboard to get back onto the intended ground track."},
-    {"id": "08-050", "q": "When countering tide by eye using a bearing, what should you do if the bearing to the destination is decreasing?", "a": "Turn to port, since you have overcompensated for the tide."}
+    {"id": "08-050", "q": "When countering tide by eye using a bearing, what should you do if the bearing to the destination is decreasing?", "a": "Turn to port, since you have overcompensated for the tide."},
+    {"id": "08-051", "q": "How do you read off the tidal stream for a given time from a tidal diamond table?", "a": "Find high water at the chart's reference (standard) port for the day in question, correcting for daylight saving time if needed, and note whether the range is closer to springs or neaps; use the tidal ladder to work out how many hours before or after that high water your time falls, then read across the nearest diamond's row for that hour, taking the rate from the springs or neaps column as appropriate."}
   ]
 }

@@ -36,7 +36,6 @@
 {"id":"03-035","q":"From what level are charted clearances (bridges, power cables, etc.) measured?","a":"From Highest Astronomical Tide (HAT); older charts may instead use Mean High Water Springs (MHWS)."},
 {"id":"03-036","q":"From what level are charted elevations (lighthouses, etc.) measured?","a":"From Mean High Water Springs (MHWS), measuring upward to the charted object."},
 {"id":"03-037","q":"What is air draught?","a":"The total distance between a vessel's waterline and the highest point of her mast, including the VHF aerial."},
-{"id":"03-038","q":"Approximately what is a cruising yacht's air draught relative to her length overall?","a":"About 125% of the length overall."},
 {"id":"03-039","q":"How do you calculate the required depth of water given draught and safety margin?","a":"Required depth = draught + safety margin."},
 {"id":"03-040","q":"How do you calculate the height of tide required to cross a charted depth?","a":"Height of tide required = draught + safety margin - charted depth."},
 {"id":"03-041","q":"How do you calculate the height of tide required to cross a drying height?","a":"Height of tide required = draught + safety margin + drying height."},
@@ -58,5 +57,6 @@
 {"id":"03-057","q":"How does high pressure affect sea level compared with predicted tidal heights?","a":"High pressure pushes sea level down, giving lower tides than predicted."},
 {"id":"03-058","q":"How does low pressure affect sea level compared with predicted tidal heights?","a":"Low pressure allows sea level to rise, giving higher tides than predicted."},
 {"id":"03-059","q":"What is meant by a vessel being 'neeped'?","a":"Running aground at high water springs and being unable to float off for weeks, until a sufficiently high spring tide returns."},
-{"id":"03-060","q":"By how much can one-metre waves reduce the effective depth of water below the calm-water calculation?","a":"About 0.5 metres, and occasional waves up to three times the average wave height may occur."}
+{"id":"03-060","q":"By how much can one-metre waves reduce the effective depth of water below the calm-water calculation?","a":"About 0.5 metres, and occasional waves up to three times the average wave height may occur."},
+{"id":"03-061","q":"Besides a ship's almanac, where else can you obtain tidal height predictions or real-time tidal data?","a":"Online sources such as tide-prediction websites and national tidal/sea-level services; local tide tables from chandleries, marinas or harbour offices, useful for secondary ports; and chart plotters or navigation apps and software, which can calculate intermediate heights directly."}
 ]}

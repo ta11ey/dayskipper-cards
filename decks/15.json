@@ -8,11 +8,6 @@
       "a": "ColRegs (also called the Rules of the Road)"
     },
     {
-      "id": "15-002",
-      "q": "Does the phrase \"right of way\" appear in the ColRegs?",
-      "a": "No; the rules instead define a give-way vessel and a stand-on vessel"
-    },
-    {
       "id": "15-003",
       "q": "When does a vessel under sail count as a \"sailing vessel\" under the rules?",
       "a": "Only when her engine, if fitted, is not being used to propel her"
@@ -351,6 +346,11 @@
       "id": "15-070",
       "q": "In restricted visibility, what must a vessel do if she hears another vessel's fog signal apparently forward of her beam?",
       "a": "Reduce speed to the minimum at which she can be kept on course, take all way off if necessary, and navigate with extreme caution until the danger of collision is over"
+    },
+    {
+      "id": "15-071",
+      "q": "Beyond altering course by at least 30 degrees, what other qualities should any collision-avoiding action have?",
+      "a": "It should be positive, made in ample time, carried out with due regard to good seamanship, and large enough to be readily apparent to the other vessel, avoiding a succession of small course or speed alterations"
     }
   ]
 }

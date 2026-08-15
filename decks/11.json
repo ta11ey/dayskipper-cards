@@ -226,6 +226,11 @@
       "id": "11-045",
       "q": "What is the International Port Traffic Signals system used for?",
       "a": "A standard system of lights, and sometimes flags, at harbour entrances indicating whether vessels may proceed, must not proceed, or may proceed only on specific orders."
+    },
+    {
+      "id": "11-046",
+      "q": "Give three examples of the kind of local regulations a pilot book or almanac might list for a harbour.",
+      "a": "A requirement for small craft to keep to a specified channel, a speed limit within the harbour, and an exclusion zone around naval vessels enforced by armed response."
     }
   ]
 }

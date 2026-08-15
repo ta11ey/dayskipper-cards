@@ -20,13 +20,11 @@
     {"id": "14-016", "q": "What temperature difference between land and sea is needed for a sea breeze to develop?", "a": "The land needs to be more than three degrees warmer than the sea."},
     {"id": "14-017", "q": "When does a sea breeze typically start and reach its peak strength?", "a": "It typically starts by late morning and reaches maximum strength in the late afternoon."},
     {"id": "14-018", "q": "What causes a land breeze?", "a": "At night the land cools faster than the sea, creating relative high pressure over the land, so wind flows from the land out to the relatively low pressure over the sea."},
-    {"id": "14-019", "q": "What is the Maritime Safety Information broadcast frequency from HM Coastguard on VHF in the UK?", "a": "Every three hours."},
     {"id": "14-020", "q": "How many sea areas is the UK Shipping Forecast divided into?", "a": "31 areas."},
     {"id": "14-021", "q": "How many areas does the UK Inshore Waters Forecast cover, how far offshore, and how often is it issued?", "a": "19 areas, covering up to 12 miles offshore, issued four times per day."},
     {"id": "14-022", "q": "Name sources of a marine weather forecast other than the internet.", "a": "Navtex, printed forecasts in the harbour or marina office, scheduled VHF broadcasts from the Coastguard, and national or local radio."},
     {"id": "14-023", "q": "What are overfalls?", "a": "Breaking waves caused by a shelving bottom, underwater obstructions, or wind against tide, marked on large-scale charts."},
     {"id": "14-024", "q": "At what wind strength is a strong wind warning issued?", "a": "When the average wind is expected to be Force 6 or Force 7."},
-    {"id": "14-025", "q": "What is Force 6 often nicknamed?", "a": "A \"yachtsman's gale\"."},
     {"id": "14-026", "q": "What wind speed and gust range defines a Gale warning?", "a": "Force 8 or more: winds of 34-40 knots, or gusts reaching 43-51 knots."},
     {"id": "14-027", "q": "What wind speed and gust range defines a Severe Gale warning?", "a": "Force 9: winds of 41-47 knots, or gusts reaching 52-60 knots."},
     {"id": "14-028", "q": "What wind speed and gust range defines a Storm warning?", "a": "Force 10: winds of 48-55 knots, or gusts reaching 61-68 knots."},
@@ -61,6 +59,8 @@
     {"id": "14-057", "q": "What visibility range defines \"Very poor\" in a forecast?", "a": "Less than 1,000 metres."},
     {"id": "14-058", "q": "What visibility range defines \"Poor\" in a forecast?", "a": "Between 1,000 metres and 2 nautical miles."},
     {"id": "14-059", "q": "What visibility range defines \"Moderate\" in a forecast?", "a": "Between 2 and 5 nautical miles."},
-    {"id": "14-060", "q": "What visibility range defines \"Good\" in a forecast?", "a": "More than 5 nautical miles."}
+    {"id": "14-060", "q": "What visibility range defines \"Good\" in a forecast?", "a": "More than 5 nautical miles."},
+    {"id": "14-061", "q": "Besides wind strength, what other factors increase wave height at sea?", "a": "Fetch (the distance over which the wind has been blowing over open water), duration (how long the wind has been blowing from one direction), and swell (waves arriving from a distant gale or storm)."},
+    {"id": "14-062", "q": "How can you judge the likely wind direction at a point on an isobar chart?", "a": "The wind blows roughly 15 degrees across the isobars because of the Coriolis effect, diverging outward from the centre of a high and converging inward toward the centre of a low."}
   ]
 }
