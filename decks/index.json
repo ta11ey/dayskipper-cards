@@ -43,5 +43,15 @@
   "nn": "09",
   "title": "Electronic Navigation",
   "count": 55
+ },
+ {
+  "nn": "10",
+  "title": "Visual Aids to Navigation",
+  "count": 57
+ },
+ {
+  "nn": "11",
+  "title": "Pilotage",
+  "count": 45
  }
 ]

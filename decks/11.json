@@ -1,0 +1,231 @@
+{
+  "nn": "11",
+  "title": "Pilotage",
+  "cards": [
+    {
+      "id": "11-001",
+      "q": "What is pilotage?",
+      "a": "The use of fixed references, visible by sight or radar, to guide a vessel to its destination, mainly used in confined waters."
+    },
+    {
+      "id": "11-002",
+      "q": "Why are open-water navigation methods such as dead reckoning, estimated position and course to steer often unsuitable in confined waters?",
+      "a": "Hazards can be so close together and numerous that these methods are too slow and too inaccurate to keep the vessel safe."
+    },
+    {
+      "id": "11-003",
+      "q": "If navigation is the art of knowing where you are, what is pilotage said to be?",
+      "a": "The art of knowing where you are not, meaning knowing that you are not in the position of the hazards."
+    },
+    {
+      "id": "11-004",
+      "q": "What are the three main tools used to accomplish visual pilotage?",
+      "a": "Transits, bearings, and depth contours."
+    },
+    {
+      "id": "11-005",
+      "q": "What rule should govern moving from one pilotage leg to the next?",
+      "a": "Never move from a known position until you have certainty over the next leg."
+    },
+    {
+      "id": "11-006",
+      "q": "Why should a skipper not rely solely on GPS or a chart plotter in confined waters?",
+      "a": "GPS and electronic charts are subject to errors and can give a false sense of security, so the position should be verified against what can actually be seen and other instruments."
+    },
+    {
+      "id": "11-007",
+      "q": "Where should the skipper be positioned when pilotage is required to keep the vessel safe?",
+      "a": "On deck, where the situation and any fixed charted objects can be observed directly."
+    },
+    {
+      "id": "11-008",
+      "q": "What should be prepared before entering an area that requires pilotage?",
+      "a": "A written pilotage plan or sketch detailing each leg, which can be taken on deck rather than relying on the chart table."
+    },
+    {
+      "id": "11-009",
+      "q": "What two items are described as an essential part of the pilotage toolkit?",
+      "a": "A good pair of binoculars and a hand-bearing compass."
+    },
+    {
+      "id": "11-010",
+      "q": "How is a magnetic bearing taken with a hand-bearing compass converted to a true bearing for plotting?",
+      "a": "By subtracting the westerly variation from the magnetic bearing."
+    },
+    {
+      "id": "11-011",
+      "q": "What does a single bearing to a charted object tell you about your position?",
+      "a": "That you are somewhere along that bearing (a position line), but not exactly where along it."
+    },
+    {
+      "id": "11-012",
+      "q": "Why should a boat's speed be reduced as a pilotage scenario develops?",
+      "a": "To allow enough time to think and translate the paper plan into what is actually being seen, even if the harbour speed limit allows faster."
+    },
+    {
+      "id": "11-013",
+      "q": "Why might a helmsman following a transit point the bow slightly off the direct line to the destination in a cross tide?",
+      "a": "Pointing slightly into the tide counteracts the tidal stream so the vessel's track over the ground stays on the transit line."
+    },
+    {
+      "id": "11-014",
+      "q": "What is the simplest way to fix your position using a charted object?",
+      "a": "Sail up alongside or near it and note your position as you pass."
+    },
+    {
+      "id": "11-015",
+      "q": "Why should a charted object fixed to the seabed be preferred over a buoy for a position fix, where possible?",
+      "a": "Buoys can be relocated, especially in areas of shifting sand or mud banks."
+    },
+    {
+      "id": "11-016",
+      "q": "What is buoy hopping?",
+      "a": "Navigating along a marked route by treating each buoy in turn like a waypoint."
+    },
+    {
+      "id": "11-017",
+      "q": "What is the main risk of buoy hopping?",
+      "a": "Missing a buoy and cutting the corner, which can run the vessel aground on the very hazard the missed buoy was marking."
+    },
+    {
+      "id": "11-018",
+      "q": "How can you guard against missing a buoy while buoy hopping, especially at night?",
+      "a": "Note the bearing, distance and light sequence between buoys in advance, identify each one as you pass, and cross it off the pilotage plan."
+    },
+    {
+      "id": "11-019",
+      "q": "What subtle danger affects a boat steered straight at a target buoy in wind or tide?",
+      "a": "The actual track over the ground curves towards the shallows even though the bow is pointed at the buoy."
+    },
+    {
+      "id": "11-020",
+      "q": "How can you counter being set off track while steering towards a target buoy?",
+      "a": "Look beyond the buoy for an impromptu transit, two stationary objects roughly in line, to check your track over the ground."
+    },
+    {
+      "id": "11-021",
+      "q": "What is the advantage of following a depth contour along one side of a channel rather than staying mid-channel?",
+      "a": "You know which way to turn to find deeper water if the depth starts to fall."
+    },
+    {
+      "id": "11-022",
+      "q": "What must be applied to a depth sounder reading to relate it to a charted depth contour?",
+      "a": "The current height of tide must be subtracted from the sounder reading before comparing it to the charted contour."
+    },
+    {
+      "id": "11-023",
+      "q": "What is an attack point?",
+      "a": "A fixed position from which a bearing is taken to a chosen depth contour so that it can be reached and followed to safety, particularly useful in fog."
+    },
+    {
+      "id": "11-024",
+      "q": "How can crossing a well-defined depth contour give a position line?",
+      "a": "By adding the predicted height of tide to the charted contour depth, then noting when the depth sounder reads that value, you know you are somewhere on that contour."
+    },
+    {
+      "id": "11-025",
+      "q": "How can a bearing be combined with a depth contour to obtain a fix?",
+      "a": "The point where the bearing line intersects the depth contour gives a rough position, though contours are not always drawn precisely so caution is needed."
+    },
+    {
+      "id": "11-026",
+      "q": "What is a transit?",
+      "a": "Two charted objects seen in line, giving an accurate line of position or a safe track to follow."
+    },
+    {
+      "id": "11-027",
+      "q": "If a transit comes out of line, how do you regain it?",
+      "a": "Steer back towards the direction of the frontmost (nearest) mark until the transit realigns."
+    },
+    {
+      "id": "11-028",
+      "q": "How can two separate transits be used together?",
+      "a": "Sail down one transit until the second transit comes into line, giving an accurate crossing fix of your position."
+    },
+    {
+      "id": "11-029",
+      "q": "What are leading lights?",
+      "a": "A pair of lights, or their towers by day, that when kept in line mark a safe course into a harbour or clearance from a hazard, in the same way as a transit."
+    },
+    {
+      "id": "11-030",
+      "q": "What is a lead bearing?",
+      "a": "A charted compass bearing to an object that must be maintained to stay within a safe or deep part of a channel."
+    },
+    {
+      "id": "11-031",
+      "q": "What is a back bearing?",
+      "a": "The reciprocal of a bearing to a charted object, used to guide a vessel back out of a channel or away from a hazard."
+    },
+    {
+      "id": "11-032",
+      "q": "What is a clearing bearing?",
+      "a": "A bearing to a charted object that marks the limit of safe water, acting like a fence that must not be crossed."
+    },
+    {
+      "id": "11-033",
+      "q": "What do the abbreviations NMT and NLT mean when marked on a clearing bearing?",
+      "a": "Not More Than and Not Less Than."
+    },
+    {
+      "id": "11-034",
+      "q": "How are clearing bearings used when tacking a sailing vessel into a hazardous anchorage?",
+      "a": "The vessel tacks when the bearing to the reference object approaches the predefined not-more-than or not-less-than limit."
+    },
+    {
+      "id": "11-035",
+      "q": "What is a turning bearing?",
+      "a": "A bearing to a charted object that indicates the point at which it is safe to turn into an anchorage or channel."
+    },
+    {
+      "id": "11-036",
+      "q": "When are clearing bearings especially useful?",
+      "a": "When a danger cannot be seen, either because it lies below the surface or because it is dark."
+    },
+    {
+      "id": "11-037",
+      "q": "What is the technique for a three-point fix?",
+      "a": "Take bearings on three charted objects with well-spread angles between them, noting the fastest-changing (beam) bearing last, then convert to true and plot them."
+    },
+    {
+      "id": "11-038",
+      "q": "What is a cocked hat?",
+      "a": "The triangle formed where three plotted position lines fail to intersect at a single point; the true position lies somewhere within it."
+    },
+    {
+      "id": "11-039",
+      "q": "What two radar features allow an accurate fix to be taken from a single object?",
+      "a": "The variable range marker (VRM), which gives range, and the electronic bearing line (EBL), which gives bearing relative to the ship's head."
+    },
+    {
+      "id": "11-040",
+      "q": "What kind of information do pilot books and almanacs provide for pilotage planning?",
+      "a": "Descriptions of the area, pilotage notes, chartlets, restrictions and regulations, VHF channels to monitor, and marina facilities."
+    },
+    {
+      "id": "11-041",
+      "q": "What two conditions should be checked before finalising a pilotage plan for a destination?",
+      "a": "That the destination is tenable in the forecast wind conditions, and that there will be sufficient height of tide for the planned arrival or departure."
+    },
+    {
+      "id": "11-042",
+      "q": "Which pilotage technique should be used in preference to bearings whenever possible, and why?",
+      "a": "Transits, because they are much easier to monitor."
+    },
+    {
+      "id": "11-043",
+      "q": "What checks are needed to trust depth contours as reliable position lines?",
+      "a": "The depth gauge must be properly offset, the charted contours must be reliable, and the current tidal height must be correctly calculated."
+    },
+    {
+      "id": "11-044",
+      "q": "What question should you always ask yourself when undertaking any kind of pilotage?",
+      "a": "What you would do if visibility became restricted by fog."
+    },
+    {
+      "id": "11-045",
+      "q": "What is the International Port Traffic Signals system used for?",
+      "a": "A standard system of lights, and sometimes flags, at harbour entrances indicating whether vessels may proceed, must not proceed, or may proceed only on specific orders."
+    }
+  ]
+}

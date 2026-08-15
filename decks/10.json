@@ -1,0 +1,291 @@
+{
+  "nn": "10",
+  "title": "Visual Aids to Navigation",
+  "cards": [
+    {
+      "id": "10-001",
+      "q": "What organisation was formed in 1979 to unify the world's buoyage systems?",
+      "a": "The International Association of Lighthouse Authorities (IALA)."
+    },
+    {
+      "id": "10-002",
+      "q": "Which areas use IALA Region B buoyage?",
+      "a": "The Americas, the Caribbean, Japan, the Philippines, and Korea (all other regions use IALA A)."
+    },
+    {
+      "id": "10-003",
+      "q": "In IALA A, what colour lateral mark is kept to port when entering harbour (direction of buoyage)?",
+      "a": "Red."
+    },
+    {
+      "id": "10-004",
+      "q": "In IALA A, what colour lateral mark is kept to starboard when entering harbour?",
+      "a": "Green (IALA B is the reverse of both)."
+    },
+    {
+      "id": "10-005",
+      "q": "How many different types of IALA navigational mark are there?",
+      "a": "Six: lateral, cardinal, safe water, isolated danger, special, and emergency wreck marks."
+    },
+    {
+      "id": "10-006",
+      "q": "What is the primary purpose of lateral marks?",
+      "a": "To define the edges of a navigable channel, most commonly when entering or leaving harbours."
+    },
+    {
+      "id": "10-007",
+      "q": "Why might a small craft deliberately navigate outside a buoyed channel?",
+      "a": "To stay clear of large commercial vessels constrained to use the channel, often in slightly shallower water outside it."
+    },
+    {
+      "id": "10-008",
+      "q": "What colour, shape, and top mark do port lateral (red) marks have in IALA A?",
+      "a": "Red colour; spar, cylindrical, pillar, or conical shape; square or flat top mark."
+    },
+    {
+      "id": "10-009",
+      "q": "What light rhythm can a port lateral mark show?",
+      "a": "Red, any rhythm, except two-plus-one (2+1) which is reserved for preferred channel marks."
+    },
+    {
+      "id": "10-010",
+      "q": "What colour, shape, and top mark do starboard lateral (green) marks have in IALA A?",
+      "a": "Green colour; spar, conical, pillar, or cylindrical shape; conical or pointed top mark."
+    },
+    {
+      "id": "10-011",
+      "q": "What light rhythm can a starboard lateral mark show?",
+      "a": "Green, any rhythm, except two-plus-one (2+1) which is reserved for preferred channel marks."
+    },
+    {
+      "id": "10-012",
+      "q": "When lateral buoys are numbered, are starboard hand buoys odd or even?",
+      "a": "Odd (port hand buoys are even)."
+    },
+    {
+      "id": "10-013",
+      "q": "What top marks do port and starboard hand posts carry, if fitted?",
+      "a": "Port hand posts have cylindrical top marks; starboard hand posts have conical top marks."
+    },
+    {
+      "id": "10-014",
+      "q": "What does the direction of buoyage symbol on a chart indicate?",
+      "a": "The direction in which lateral buoys should be passed, laid in the direction of the flood (incoming) tide."
+    },
+    {
+      "id": "10-015",
+      "q": "What is the general direction of buoyage around the British Isles?",
+      "a": "North along the west coast and through the Irish Sea, east through the English Channel, and north through the North Sea."
+    },
+    {
+      "id": "10-016",
+      "q": "What indicates that a channel divides into a preferred (main) channel and a secondary channel?",
+      "a": "A preferred channel mark, a modified lateral mark with horizontal bands of both colours."
+    },
+    {
+      "id": "10-017",
+      "q": "How do you identify a preferred channel to starboard buoy?",
+      "a": "Colour red with a green horizontal stripe; cylindrical, pillar, or spar shape; single red cylinder (can) top mark; red composite group flashing 2+1 light."
+    },
+    {
+      "id": "10-018",
+      "q": "How do you identify a preferred channel to port buoy?",
+      "a": "Colour green with a red horizontal stripe; conical, pillar, or spar shape; single green cone (point upward) top mark; green composite group flashing 2+1 light."
+    },
+    {
+      "id": "10-019",
+      "q": "A buoy is mainly green with a red stripe and flashes green 2+1 — what does it indicate, and how should the main channel treat it?",
+      "a": "A preferred channel to port; a vessel using the main (preferred) channel treats it as a starboard hand mark."
+    },
+    {
+      "id": "10-020",
+      "q": "What hazard does an isolated danger mark indicate?",
+      "a": "An isolated danger such as a rock, shoal, or wreck, placed directly above the hazard, with navigable water all around it."
+    },
+    {
+      "id": "10-021",
+      "q": "How do you identify an isolated danger mark by colour, shape, and top mark?",
+      "a": "Horizontal black and red stripes; conical, pillar, or spar shape; two black balls (spheres) in a vertical line as top mark."
+    },
+    {
+      "id": "10-022",
+      "q": "What is the light characteristic of an isolated danger mark, and on which side(s) can it be passed?",
+      "a": "White, group flashing 2 — Fl(2); it can be passed on either side since it marks a relatively small hazard."
+    },
+    {
+      "id": "10-023",
+      "q": "What does a safe water mark indicate, and what is another name for it?",
+      "a": "Safe, navigable water all around the buoy; also known as a fairway mark. Often marks the approach to a buoyed channel, a mid-channel centreline, or landfall."
+    },
+    {
+      "id": "10-024",
+      "q": "How do you identify a safe water mark by colour, shape, and top mark?",
+      "a": "Vertical red and white stripes; spherical, pillar, or spar shape; if a top mark is carried, a single red sphere."
+    },
+    {
+      "id": "10-025",
+      "q": "What light characteristics can a safe water mark show?",
+      "a": "White, showing a long flash every 10 seconds, isophase, occulting, or Morse A."
+    },
+    {
+      "id": "10-026",
+      "q": "What are special marks used for?",
+      "a": "Race marks, defining swimming or recreation zones, cables and pipelines (including outfall sewerage pipes), or firing ranges; they have no navigational significance."
+    },
+    {
+      "id": "10-027",
+      "q": "How do you identify a special mark, and what light does it show if lit?",
+      "a": "Yellow colour, often with a yellow X (cross on its side) top mark, in various shapes; if lit, yellow, any rhythm not used by other white lights nearby."
+    },
+    {
+      "id": "10-028",
+      "q": "What is a temporary wreck marking (emergency wreck) buoy used for?",
+      "a": "To mark a recent wreck, before it is salvaged or later marked more permanently by an isolated danger mark or cardinal marks."
+    },
+    {
+      "id": "10-029",
+      "q": "How do you identify an emergency wreck mark by colour, shape, top mark, and light?",
+      "a": "Vertical blue and yellow stripes; pillar or spar shape; yellow cross top mark if carried; alternating blue and yellow, 1 second flashes with a 0.5 second interval."
+    },
+    {
+      "id": "10-030",
+      "q": "What is the purpose of a cardinal mark?",
+      "a": "Used with the compass to indicate the direction from the mark in which the deepest navigable water lies, to draw attention to a bend, junction, or fork in a channel, or to mark the end of a shoal."
+    },
+    {
+      "id": "10-031",
+      "q": "How is a cardinal mark named, and what colours and light colour do all cardinal marks share?",
+      "a": "Named after the quadrant (north, east, south, or west) in which it is placed; all are black and yellow with a white light."
+    },
+    {
+      "id": "10-032",
+      "q": "How do you identify a north cardinal mark by colour and top mark, and what light does it show?",
+      "a": "Black over yellow; two black cones on top, both pointing upward; white, continuous quick flashing or very quick flashing (Q or VQ)."
+    },
+    {
+      "id": "10-033",
+      "q": "How do you identify an east cardinal mark by colour and top mark, and what light does it show?",
+      "a": "Black, yellow, black (top to bottom); two black cones pointing away from each other; white Q(3) 10s or VQ(3) 5s."
+    },
+    {
+      "id": "10-034",
+      "q": "How do you identify a south cardinal mark by colour and top mark, and what light does it show?",
+      "a": "Yellow over black; two black cones on top, both pointing downward; white Q(6)+LFl 15s or VQ(6)+LFl 10s."
+    },
+    {
+      "id": "10-035",
+      "q": "How do you identify a west cardinal mark by colour and top mark, and what light does it show?",
+      "a": "Yellow, black, yellow (top to bottom); two black cones pointing towards each other; white Q(9) 15s or VQ(9) 10s."
+    },
+    {
+      "id": "10-036",
+      "q": "A mark shows Q(3) 10s, white light — what type of mark is it?",
+      "a": "An east cardinal mark (three quick flashes)."
+    },
+    {
+      "id": "10-037",
+      "q": "A mark shows VQ(9) 10s, white light — what type of mark is it?",
+      "a": "A west cardinal mark (nine very quick flashes)."
+    },
+    {
+      "id": "10-038",
+      "q": "A mark shows continuous very quick flashing white light with no grouping — what type of mark is it?",
+      "a": "A north cardinal mark."
+    },
+    {
+      "id": "10-039",
+      "q": "A mark shows VQ(6)+LFl 10s, white light — what type of mark is it?",
+      "a": "A south cardinal mark (six very quick flashes plus one long flash)."
+    },
+    {
+      "id": "10-040",
+      "q": "What memory aid links cardinal light sequences to a clock face?",
+      "a": "North at twelve o'clock is continuous flashing, east at three o'clock is three flashes, south at six o'clock is six plus one long flash, and west at nine o'clock is nine flashes."
+    },
+    {
+      "id": "10-041",
+      "q": "What does a flashing (Fl) light characteristic mean?",
+      "a": "Short periods of light with longer periods of darkness."
+    },
+    {
+      "id": "10-042",
+      "q": "What are the approximate flash rates of quick flashing (Q) and very quick flashing (VQ) lights?",
+      "a": "Q flashes about once per second; VQ flashes 80-159 times per minute, normally 100 or 120 flashes per minute."
+    },
+    {
+      "id": "10-043",
+      "q": "What is a long flash (LFl)?",
+      "a": "A flash of two seconds or more."
+    },
+    {
+      "id": "10-044",
+      "q": "What does group flashing, e.g. Fl(3) G.5s, mean?",
+      "a": "A group of three green flashes, with a new group commencing every 5 seconds."
+    },
+    {
+      "id": "10-045",
+      "q": "What does composite group flashing, e.g. Fl(2+1)R.10s, mean?",
+      "a": "A mixed pattern of groups, here two red flashes followed by one red flash, repeating every 10 seconds."
+    },
+    {
+      "id": "10-046",
+      "q": "What does an isophase (Iso) light characteristic mean, e.g. Iso 6s?",
+      "a": "A light on and off for equal periods; Iso 6s is on for 3 seconds and off for 3 seconds."
+    },
+    {
+      "id": "10-047",
+      "q": "What does an occulting (Oc) light characteristic mean, e.g. Oc(2) R.10s?",
+      "a": "A light mainly on but going off for short periods; here a red light goes off twice every 10 seconds."
+    },
+    {
+      "id": "10-048",
+      "q": "What does Mo(U) describe?",
+      "a": "A light signalling the Morse code letter U (dot-dot-dash), meaning 'you are standing into danger'."
+    },
+    {
+      "id": "10-049",
+      "q": "What does an alternating (Al) light characteristic mean, e.g. Al WR?",
+      "a": "A light that alternates between two different colours, here white and red."
+    },
+    {
+      "id": "10-050",
+      "q": "Why is a fixed (F) light never shown alone as a navigation mark, and where are paired fixed lights commonly located?",
+      "a": "Because it could be confused with a vessel's navigation light; paired fixed lights (one above the other) are commonly on the end of a pier or breakwater."
+    },
+    {
+      "id": "10-051",
+      "q": "What does Fixed and Flashing (F Fl) mean?",
+      "a": "A fixed light that also shows short periods of higher intensity (a flash)."
+    },
+    {
+      "id": "10-052",
+      "q": "In a light description such as Fl.G.2.5s 38m 10M, what do the height and range figures represent?",
+      "a": "38m is the light's height above mean high water springs; 10M is its nominal range in nautical miles, the distance it can be seen in good visibility."
+    },
+    {
+      "id": "10-053",
+      "q": "What does a Dir (directional) or sectored light show?",
+      "a": "A light that appears a different colour, such as white, red, or green, depending on the direction it is viewed from."
+    },
+    {
+      "id": "10-054",
+      "q": "In a sector light guiding a channel approach, what do red, green, and white typically indicate?",
+      "a": "Red means too far to port, green means too far to starboard, and white means on track, clear of obstructions."
+    },
+    {
+      "id": "10-055",
+      "q": "What is a transit (leading line) used for, and what should you do if you are too far to port or starboard of it?",
+      "a": "To mark a deepwater channel by keeping two fixed marks in line; if too far to port alter course to starboard, if too far to starboard alter course to port, to bring the marks back into line."
+    },
+    {
+      "id": "10-056",
+      "q": "What is a Racon, and how is it shown on a chart?",
+      "a": "A special type of radar reflector known as a radar beacon, shown on the chart as a purple circle around the mark with the word 'Racon'."
+    },
+    {
+      "id": "10-057",
+      "q": "Why must mariners remain cautious even when using up-to-date charts?",
+      "a": "Buoys and lights can be changed, moved, removed, dragged, wrecked, or damaged, and lights can be out of order, so charts should be checked against Notices to Mariners."
+    }
+  ]
+}
